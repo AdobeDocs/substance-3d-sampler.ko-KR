@@ -2,10 +2,10 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 13%
+source-wordcount: '653'
+ht-degree: 14%
 ---
 
 # Substance 3D Sampler {#using}
@@ -56,6 +56,8 @@ ht-degree: 13%
     + [내보내기 패널](/help/interface/panels/share-panel.md)
     + [물리적 크기 패널](/help/interface/panels/physical-size-panel.md)
     + [노출된 파라미터 패널](/help/interface/panels/exposed-parameters-panel.md)
+    + [재질 사전 설정](/help/interface/panels/material-presets.md)
+    + [셰이더 설정 패널](/help/interface/panels/shader-settings-panel.md)
   + 도구 및 위젯{#tools-and-widgets}
     + [도구 및 위젯 개요](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [슬라이더](/help/interface/tools-and-widgets/sliders.md)
@@ -150,7 +152,7 @@ ht-degree: 13%
     + [흙](/help/filters/wear-and-finish/dirt.md)
     + [버려진 잇몸](/help/filters/wear-and-finish/discarded-gums.md)
     + [Dust](/help/filters/wear-and-finish/dust.md)
-    + [에로드](/help/filters/wear-and-finish/erode.md)
+    + [풍화](/help/filters/wear-and-finish/erode.md)
     + [금속 마감](/help/filters/wear-and-finish/metal-finish.md)
     + {hide-from-toc}[나무 끝내기](/help/filters/wear-and-finish/wood-finish.md)
     + [이끼](/help/filters/wear-and-finish/moss.md)
@@ -174,6 +176,9 @@ ht-degree: 13%
   + [비트맵으로 사용](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe Standard Material](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
+  + [비트맵으로 사용](/help/features-and-workflows/base-material.md)
+  + [생성형 워크플로우](/help/features-and-workflows/generative-workflows.md)
+  + [성능 모드](/help/features-and-workflows/performance-mode.md)
   + 고급 재질{#advanced-materials}
     + [고급 재질 제작](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [퍼즈](../features-and-workflows/create-advanced-materials/fuzz.md)
