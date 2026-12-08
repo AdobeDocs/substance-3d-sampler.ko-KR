@@ -1,8 +1,8 @@
 ---
 description: Substance 3D Sampler의 나무 마감재 필터를 사용하면 다양한 나무 표면 마감재와 텍스처를 재질에 적용할 수 있습니다.
 title: 나무 마감재
-hold: true
-source-git-commit: f281c7ec254de74381b2565f835cc32e4de643d2
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '368'
 ht-degree: 0%

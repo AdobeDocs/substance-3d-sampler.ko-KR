@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/panels/shader-settings-panel.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/kr/substance-3d-sampler/interface/panels/shader-settings-panel.html"
+breadcrumb-title: ""
 description: Substance 3D Sampler의 [셰이더 설정] 패널을 사용하여 재질 셰이더 속성 및 렌더링 옵션을 구성하는 방법을 알아봅니다.
 helpx_creative_field: ""
 helpx_description: Sampler > Interface > Panels > Shader Settings panel
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 셰이더 설정 패널
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 55277f7a92e97bf530dd2a2edf4e16c88bb57793
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
 source-wordcount: '160'
 ht-degree: 15%
-
 ---
-
 
 # 셰이더 설정 패널
 
@@ -30,7 +29,7 @@ ht-degree: 15%
 
 | 매개 변수 이름 | 설명 |
 | --- | --- |
-| 법선 비율 | 표준 맵의 강도나 강도를 조정합니다. |
+| 법선 비율 | 노멀 맵의 강도나 강도를 조정합니다. |
 | 정상 및 높이 결합 | Height과 노멀 맵을 하나의 맵으로 결합할지 여부를 전환합니다. |
 | 높이 수준 | 변위에 대한 Height의 기본 수준을 변경합니다. |
 | 방출 강도 | 방출 맵의 강도를 조정합니다. |

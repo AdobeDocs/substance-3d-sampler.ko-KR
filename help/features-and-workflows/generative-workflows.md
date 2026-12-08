@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-sampler/features-and-workflows/generative-workflows.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 텍스트에서 텍스처으로, 텍스트에서 패턴으로, 이미지에서 텍스처으로 기능을 제공하는 Substance 3D Sampler의 생성 워크플로우를 사용하는 방법을 살펴보세요.
 helpx_creative_field: ""
 helpx_description: Substance 3D Sampler
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 생성형 워크플로우
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 55277f7a92e97bf530dd2a2edf4e16c88bb57793
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
 source-wordcount: '595'
 ht-degree: 0%
-
 ---
-
 
 # 생성형 워크플로우
 
@@ -31,7 +30,7 @@ Substance 3D Sampler에서는 현재 베타 버전인 텍스트 텍스처, 텍�
 텍스트-텍스처 사용 방법:
 
 1. 왼쪽 도구 모음에서 <b>생성형(Beta) </b>패널을 엽니다.
-1. 유형 드롭다운 목록에서 &quot;<b>텍스처</b>&quot;를 선택합니다.
+1. 유형 드롭다운 목록에서 &quot;<b>텍스처</b>&quot;을(를) 선택합니다.
 1. 만들려는 텍스처를 설명하는 텍스트 프롬프트를 작성합니다.
 1. 텍스처 생성을 시작하려면 <b>생성</b>을 사용하십시오. 이 기능을 사용할 때마다 네 가지 변형이 생성됩니다.
 1. 3D 또는 2D 보기에서 원하는 결과를 끌어다 놓아 <b>재질 만들기 템플릿</b>을 열거나 전용 버튼을 통해 <b>레이어에 추가</b>할 수 있습니다. <b>에셋</b>에 결과를 추가하여 나중에 손쉽게 찾을 수도 있습니다.
@@ -50,14 +49,14 @@ Text-to-Pattern을 사용하려면
 1. <b>생성</b>을 사용하여 패턴 생성을 시작합니다. 이 기능을 사용할 때마다 네 가지 변형이 생성됩니다.
 1. <b>패턴 필터</b>의 입력으로 추가하거나 전용 버튼을 통해 <b>레이어</b>에 직접 추가할 수 있습니다. <b>에셋</b> 라이브러리에 결과를 추가하여 나중에 손쉽게 찾을 수도 있습니다.
 
-#### 이미지를 텍스처로
+#### 이미지-텍스처
 
 <b>이미지-텍스처</b>은(는) 비율에 관계없이 모든 <b>참조 이미지</b>에서 <b>정방형 및 타일링 텍스처</b>의 네 가지 명제를 만듭니다. 이미 보유한 텍스처의 <b>변형을 생성</b>하거나 보유한 참조 이미지에서 바로 사용할 수 있는 텍스처를 만들 수 있습니다.
 
 이미지를 텍스처로 사용하려면 다음을 수행하십시오.
 
 1. 왼쪽 도구 모음에서 <b>생성형(Beta) </b>패널을 엽니다.
-1. 유형 드롭다운 목록에서 &quot;<b>텍스처</b>&quot;를 선택합니다.
+1. 유형 드롭다운 목록에서 &quot;<b>텍스처</b>&quot;을(를) 선택합니다.
 1. <b>이미지를 텍스트 필드</b>에 끌어다 놓거나 &quot;이미지 추가&quot; 아이콘을 클릭하여 파일 탐색기를 열고 참조로 사용할 이미지를 선택합니다.
 1. <b>생성</b>을 사용하여 참조 이미지에서 영감을 받은 텍스처 생성을 시작합니다. 이 기능을 사용할 때마다 네 가지 변형이 생성됩니다.
 1. 3D 또는 2D 보기에서 원하는 결과를 끌어다 놓아 <b>재질 만들기 템플릿</b>을 열거나 전용 버튼을 통해 <b>레이어</b>에 추가할 수 있습니다. <b>에셋</b>에 결과를 추가하여 나중에 손쉽게 찾을 수도 있습니다.

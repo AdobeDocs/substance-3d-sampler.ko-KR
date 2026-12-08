@@ -1,16 +1,14 @@
 ---
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 효율적인 재질 편집을 위한 좋은 출발점인 Sampler에서 기본 재질을 사용하는 방법에 대해 알아봅니다.
-title: 비트맵으로 사용
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 0f989901713dd30f8f936de2445caf5dc70a9225
+title: 기본 재질
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
-source-wordcount: '574'
+source-wordcount: '573'
 ht-degree: 4%
-
 ---
-
 
 # 기본 재질
 
@@ -80,7 +78,7 @@ ht-degree: 4%
 
 ### 사용자 정의 맵
 
-텍스처 맵이 이미 있는 경우 **사용자 지정 맵 입력**&#x200B;을 활성화하여 **모든 균일 값을 재정의**&#x200B;할 수 있습니다.
+이미 텍스처 맵이 있는 경우 **사용자 지정 맵 입력**&#x200B;을 활성화하여 **모든 균일 값을 재정의**&#x200B;할 수 있습니다.
 
 * 매개 변수의 사용자 정의 맵 옵션 전환
 * 기존 텍스처 연결
