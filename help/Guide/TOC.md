@@ -2,9 +2,10 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
+flush-attempt: please work?
+source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '623'
 ht-degree: 14%
 ---
 
@@ -57,7 +58,7 @@ ht-degree: 14%
     + [물리적 크기 패널](/help/interface/panels/physical-size-panel.md)
     + [노출된 파라미터 패널](/help/interface/panels/exposed-parameters-panel.md)
     + [재질 사전 설정](/help/interface/panels/material-presets.md)
-    + [셰이더 설정 패널](/help/interface/panels/shader-settings-panel.md)
+    + {hide-from-toc}[셰이더 설정 패널](/help/interface/panels/shader-settings-panel.md)
   + 도구 및 위젯{#tools-and-widgets}
     + [도구 및 위젯 개요](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [슬라이더](/help/interface/tools-and-widgets/sliders.md)
@@ -154,7 +155,7 @@ ht-degree: 14%
     + [Dust](/help/filters/wear-and-finish/dust.md)
     + [풍화](/help/filters/wear-and-finish/erode.md)
     + [금속 마감](/help/filters/wear-and-finish/metal-finish.md)
-    + {hide-from-toc}[나무 끝내기](/help/filters/wear-and-finish/wood-finish.md)
+    + [나무 마감재](/help/filters/wear-and-finish/wood-finish.md)
     + [이끼](/help/filters/wear-and-finish/moss.md)
     + [옥시데이트](/help/filters/wear-and-finish/oxidate.md)
     + [페인트](/help/filters/wear-and-finish/paint.md)
@@ -176,9 +177,8 @@ ht-degree: 14%
   + [비트맵으로 사용](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe Standard Material](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
-  + [비트맵으로 사용](/help/features-and-workflows/base-material.md)
-  + [생성형 워크플로우](/help/features-and-workflows/generative-workflows.md)
-  + [성능 모드](/help/features-and-workflows/performance-mode.md)
+  + [기본 재질](/help/features-and-workflows/base-material.md)
+  + {hide-from-toc}[생성 워크플로](/help/features-and-workflows/generative-workflows.md)
   + 고급 재질{#advanced-materials}
     + [고급 재질 제작](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [퍼즈](../features-and-workflows/create-advanced-materials/fuzz.md)
@@ -198,46 +198,37 @@ ht-degree: 14%
   + [Tajima 내보내기 도구 플러그인](/help/pipeline-and-integrations/tajima-exporter-plugin.md)
 + 기술 지원{#technical-support}
   + [기술 지원 개요](/help/technical-support/technical-support.md)
-  + {hide-from-toc}[성능 모드](/help/technical-support/performance-mode.md)
-  + {hide-from-toc}[하위 사양 모드](/help/technical-support/low-spec-mode.md)
+  + [성능 모드](/help/technical-support/performance-mode.md)
+  + [하위 사양 모드](/help/technical-support/low-spec-mode.md)
   + {hide-from-toc}[버그 보고](/help/getting-started/report-a-bug.md)
   + [로그 파일 내보내기](/help/technical-support/exporting-the-log-file.md)
   + 구성{#configuration}
-    + [구성 개요](/help/technical-support/configuration/configuration.md)
     + [설치 경로 검색](/help/technical-support/configuration/retrieving-the-installation-path.md)
     + [업데이트 검사기](/help/technical-support/configuration/update-checker.md)
     + [NVIDIA 드라이버 설정](/help/technical-support/configuration/nvidia-driver-settings.md)
     + [Linux에서의 3D 캡처 설정](/help/technical-support/configuration/3d-capture-set-up-on-linux.md)
-  + 기술 문제{#technical-issues}
-    + [기술 문제 개요](/help/technical-support/technical-issues/technical-issues.md)
   + 데이터 또는 프로젝트 문제{#data-or-project-issues}
-    + [데이터 또는 프로젝트 문제 개요](/help/technical-support/technical-issues/data-or-project-issues/data-or-project-issues.md)
     + [Substance 3D Sampler에서 Substance Alchemist 프로젝트 가져오기](/help/technical-support/technical-issues/data-or-project-issues/import-substance-alchemist-projects-in-substance-3d-sampler.md)
   + 필터 문제{#filter-issues}
-    + [필터 문제 개요](/help/technical-support/technical-issues/filter-issues/filter-issues.md)
     + [이미지를 재료로 및 흐리게 만들기 누락](/help/technical-support/technical-issues/filter-issues/image-to-material-and-delighter-are-missing.md)
     + [이미지를 재질로의 시각적 아티팩트](/help/technical-support/technical-issues/filter-issues/image-to-material-visual-artefacts.md)
   + 인터페이스 문제{#interface-issues}
-    + [인터페이스 문제 개요](/help/technical-support/technical-issues/interface-issues/interface-issues.md)
     + [글꼴이 올바르게 표시되지 않음](/help/technical-support/technical-issues/interface-issues/fonts-are-not-displayed-correctly.md)
     + [기본 인터페이스가 투명합니다.](/help/technical-support/technical-issues/interface-issues/main-interface-is-transparent.md)
   + 성능 문제{#performance-issues}
-    + [성능 문제 개요](/help/technical-support/technical-issues/performance-issues/performance-issues.md)
     + [색상 피커가 처음 여는 데 시간이 오래 걸립니다](/help/technical-support/technical-issues/performance-issues/color-picker-takes-long-time-to-open-the-first-time.md)
     + [레이어 스택 또는 다른 요소와 상호 작용할 때 인터페이스가 지연됨](/help/technical-support/technical-issues/performance-issues/interface-lags-when-interacting-with-the-layer-stack-or-other-elements.md)
   + 안정성 문제{#stability-issues}
-    + [안정성 문제 개요](/help/technical-support/technical-issues/stability-issues/stability-issues.md)
     + [재질을 내보낼 때 충돌](/help/technical-support/technical-issues/stability-issues/crash-when-exporting-a-material.md)
     + [이미지를 재료 또는 섬광으로 사용할 때 충돌](/help/technical-support/technical-issues/stability-issues/crash-when-using-the-image-to-material-or-delighter.md)
   + 시작 문제{#startup-issues}
-    + [시작 문제 개요](/help/technical-support/technical-issues/startup-issues/startup-issues.md)
     + [Linux에서 응용 프로그램이 시작되지 않음](/help/technical-support/technical-issues/startup-issues/application-doesn-t-start-on-linux.md)
     + [시작 시 충돌 - 이전 OBS 버전](/help/technical-support/technical-issues/startup-issues/crash-at-start-up-old-obs-version.md)
 + 릴리스 정보{#release-notes}
   + [릴리스 정보 개요](/help/release-notes/release-notes.md)
   + [모든 변경 내용](/help/release-notes/all-changes.md)
   + [베타](/help/release-notes/beta-version.md)
-  + {hide-from-toc}[버전 6.1](/help/release-notes/version-6-1.md)
+  + [버전 6.1](/help/release-notes/version-6-1.md)
   + [버전 6.0](/help/release-notes/version-6-0.md)
   + [버전 5.1](/help/release-notes/version-5-1-substance-3d-sampler.md)
   + [버전 5.0](/help/release-notes/version-5-0-substance-3d-sampler.md)
