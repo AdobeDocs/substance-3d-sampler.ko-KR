@@ -1,8 +1,8 @@
 ---
 description: Substance 3D Sampler 버전 6.1의 릴리스 노트를 통해 새로운 기능, 개선 사항 및 워크플로우 개선 사항에 대해 알아보십시오.
 title: 버전 6.1
-hold: true
-source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
+hold: false
+source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
 workflow-type: tm+mt
 source-wordcount: '1406'
 ht-degree: 0%
@@ -36,7 +36,7 @@ Sampler에서 더 빠르고 반응형 경험을 얻으십시오. 새로운 **성
 
 ## V6.1 릴리스 노트
 
-*(릴리스: 2026년 11월 19일)*
+*(릴리스: 2026년 12월 8일)*
 
 ## 추가됨
 

@@ -6,9 +6,9 @@ helpx_description: Sampler > Release Notes > All Changes
 title: 모든 변경 내용
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 275dc218870f111aa99533840a5aea4c3d22f0cf
+source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
 workflow-type: tm+mt
-source-wordcount: '24964'
+source-wordcount: '26210'
 ht-degree: 0%
 ---
 
@@ -18,16 +18,129 @@ ht-degree: 0%
 
 ## 버전 6
 
+## V6.1 릴리스 노트
+
+*(릴리스: 2026년 12월 8일)*
+
+## 추가됨
+
+* &lbrack;3D 보기&rbrack; 세분화된 버전으로 내장 메시 업데이트
+* &lbrack;Application&rbrack; 최소 하드웨어 요구 사항 경고를 보고하는 새로운 방법
+* &lbrack;Captis&rbrack; 4각과 8각 중 하나를 선택하는 옵션을 추가합니다
+* &lbrack;Captis&rbrack; 연결이 끊어진 Captis 장치 감지
+* &lbrack;Captis&rbrack; 새로운 Captis 빠른 작업
+* &lbrack;Content&rbrack; 자수 스타터 에셋 및 메시 에셋 업데이트
+* &lbrack;Export&rbrack; 사용자에게 내보내기 실패를 올바로 보고합니다.
+* &lbrack;Export&rbrack; Unreal Engine 4 내보내기 사전 설정 업데이트(Unreal Engine 5로 이름 변경)
+* &lbrack;Performance&rbrack; 파일에서 에셋 생성이 이제 비동기적입니다.
+* &lbrack;성능&rbrack; 주 스레드에서 작업자 스레드로 작업 로드 이동
+* &lbrack;성능&rbrack; 새로운 성능 모드
+* &lbrack;프로젝트 저장 실패 시 사용자에게 경고(&amp;r)
+* &lbrack;Scripting&rbrack; 자산에 대한 새로운 generate_thumbnail 메서드 및 리소스에 대한 새로운 유형 속성
+* &lbrack;스크립팅&rbrack; Python 모듈에서 파일에 3D 보기 스냅숏 렌더링
+* &lbrack;UI&rbrack; 놓기 영역의 아무 곳이나 클릭하면 파일 대화 상자가 열립니다.
+* &lbrack; 왼쪽 탐색 도구(equalize crop, tiling bar, 변환, repair, color..)에 대한 단축키.
+* &lbrack;UI&rbrack; qt-spectrum을 업그레이드하여 최신 아이콘 가져오기
+
+## 고정
+
+* &lbrack;3D 보기&rbrack; 즉각적인 UV 오프셋 및 회전 수정, OpenPBR에 대한 일반 비율 제거
+* &lbrack;3D 보기&rbrack; Linux에서 Hydra 뷰포트 렌더링 수정
+* &lbrack;3D 보기&rbrack; 뷰포트가 삭제되는 동안 스테이지 편집이 수행되지 않도록 하여 충돌을 방지합니다
+* &lbrack;3D 보기&rbrack; 표시된 에셋을 변경할 때 변위(Height) 정보를 올바르게 제거
+* &lbrack;3D 보기&rbrack; 메시 삭제 시 문서를 올바르게 업데이트
+* &lbrack;Analytics&rbrack; Analytics SDK 초기화 실패 시 충돌 방지
+* &lbrack;Application&rbrack; 동적 필터 디버그 정보를 계산할 때 표면이 활성 상태로 유지되도록 합니다.
+* &lbrack;Application&rbrack; 장면의 종료 시 충돌 수정
+* &lbrack;Application&rbrack; 자산 데이터베이스 서비스가 종료되는 동안 자산을 삭제할 때 발생할 수 있는 충돌 수정
+* &lbrack;Application&rbrack; Eclair 종료 리소스 및 생산자 수명 수정
+* &lbrack;Application&rbrack; Qt 및 애플리케이션 종료 경로 강화
+* &lbrack;Application&rbrack; RAM 및 VRAM 안전 마진으로 최소 사양 이하 감지 개선
+* &lbrack;응용 프로그램&rbrack; 보류 중인 캐시 요청이 완료되는 동안 일괄 처리 렌더러를 활성 상태로 유지
+* &lbrack;응용 프로그램&rbrack; 동시 Substance 프레임워크 액세스로 인한 충돌 방지
+* &lbrack;Application&rbrack; 충돌이 노드에 액세스하기 전에 null이 아닌지 테스트하여 노드를 방지합니다.
+* &lbrack;Application&rbrack; 빈 벡터의 첫 번째 요소에 액세스해서 발생하는 충돌 방지
+* &lbrack;Application&rbrack; invalidateVisibleIfs에서 충돌 방지
+* 데이터베이스 서비스가 종료되는 동안 에셋을 만들 때 충돌을 방지합니다(&lbrack;Application&rbrack;)
+* &lbrack;Application&rbrack; 종료 시 경쟁 상태 방지
+* &lbrack;Application&rbrack; 캐시 디버그 정보 스레드를 안전하게 만들어 충돌 방지
+* &lbrack;Assets&rbrack; 올바른 잠금 뒤에서 리소스가 제대로 보호되는지 확인
+* &lbrack;Assets&rbrack; 기본 스레드의 트리 컬렉션 모델 업데이트
+* 수동 모드에서 강도 값이 있는 &lbrack;Captis&rbrack; 버그
+* &lbrack;Captis&rbrack; 사용자가 백엔드에서 허용하는 것보다 큰 영역을 선택하지 못하도록 합니다.
+* &lbrack;채널 설정&rbrack; ASM에서 SpecularColor의 이중 발생
+* &lbrack;채널 설정&rbrack; 문자열에서 만든 사용 ID 수정
+* &lbrack;내용&rbrack; Atlas Scatter 불투명도 문제
+* &lbrack;Content&rbrack; 자수 필터에 금속 기능이 없습니다.
+* &lbrack;Content&rbrack; 천공 필터 수정
+* &lbrack;Content&rbrack; 스타일화 필터 범주 수정 및 리소스 패널의 일부 수정
+* &lbrack;내용&rbrack; 채우기 필터 업데이트
+* &lbrack;Creative Cloud&rbrack; Creative Cloud에서 3D 에셋에 대한 경로 수정
+* &lbrack;Engine&rbrack; 작업이 취소된 동안 엔진 데이터에 액세스할 때 충돌 방지
+* &lbrack;내보내기&rbrack; 구조의 트리가 null이 아닌지 확인하기 위한 방어 코드 추가
+* &lbrack;SBS 생성 시 충돌을 방지하기 위한 내보내기&rbrack; 방어 코드
+* &lbrack;Export&rbrack; 사용자 정의 사용을 엔진에 의해 알려진 경우에도 출력 가능
+* &lbrack;내보내기&rbrack; 내보내기 사전 설정 수정
+* &lbrack;내보내기&rbrack; 노멀 맵은 USD에서 raw로 내보내집니다.
+* &lbrack;Export&rbrack; 사전 설정으로 내보낼 때 사용 대신 출력 레이블을 사용합니다.
+* &lbrack;노출된 매개 변수&rbrack; 동적 필터에서 노출된 매개 변수 수정
+* &lbrack;Exposed Parameters&rbrack; 이름 변경 시 노출된 매개 변수의 업데이트 수정
+* &lbrack;Filters&rbrack; 모든 플랫폼에서 실행되는 모든 간에 동적 필터 수정 식별자가 동일한지 확인합니다.
+* &lbrack;Filters&rbrack; 자동 타일링 맵 선택에서 지원되지 않는 사용 숨기기
+* &lbrack;레이어&rbrack; 레이어 가시성을 변경하면 항상 구조가 다시 생성됩니다.
+* 복제 스탬프를 특정 영역 위에 병합할 때 &lbrack;Layers&rbrack; 충돌
+* &lbrack;Layers&rbrack; 이제 스택에 직접 생성기를 삽입하면 비틀기와 노드 이름이 올바르게 설정됩니다.
+* &lbrack;Layers&rbrack; 칠이 있는 생성기를 삽입하면 피커에 텍스처가 제대로 표시됩니다
+* &lbrack;Layers&rbrack; 그리는 동안 칠의 대상을 변경할 때 충돌 방지
+* &lbrack;Layers&rbrack; 프로젝트 내의 재질을 전환할 때 속성 패널을 새로 고칩니다.
+* &lbrack;Localization&rbrack; 중국어 문자 집합 규격을 GB로 수정합니다18030
+* &lbrack;물리적 크기&rbrack; 물리적 크기가 비활성화된 경우 물리적 크기 조정 비활성화
+* &lbrack;물리적 크기&rbrack; 채우는 동안 물리적 크기 및 입력 크기를 편집 가능한 상태로 유지
+* 복제 스탬프에 페인팅한 후 저장할 때 &lbrack;Project&rbrack; 충돌
+* &lbrack;프로젝트&rbrack; 세션 및 프로젝트 이름이 실제로 저장되는지 확인
+* &lbrack;프로젝트&rbrack; 저장 중 편집이 발생할 때 프로젝트가 수정된 것으로 표시된 상태로 유지
+* &lbrack;프로젝트&rbrack; 트리 저장 시 충돌 방지
+* &lbrack;프로젝트&rbrack; 데이터베이스에서 손상된 프로젝트 복원 중
+* &lbrack;빠른 작업&rbrack; 스택에 이미지가 없을 때 이미지 선택 팝업을 표시합니다.
+* &lbrack;빠른 작업&rbrack; 빠른 작업 문제 해결; 빠른 작업을 취소해도 더 이상 빠른 시작이 닫히지 않습니다.
+* &lbrack;빠른 작업&rbrack; 텍스처 가져오기에서 일부 채널을 사용하도록 설정하라는 메시지가 표시되며 활성화해서는 안 됩니다.
+* &lbrack;빠른 작업&rbrack; 빠른 작업이 로드되지 않을 경우 충돌 방지
+* &lbrack;빠른 작업&rbrack; 빠른 작업 콘텐츠 업데이트
+* &lbrack;Rendering&rbrack; ASM 재질에 대한 combineNormalAndHeight 수정
+* &lbrack;Rendering&rbrack; Vulkan이 있는 표시 가능한 텍스처의 사용 수정
+* &lbrack;렌더링&rbrack; 고유 사용 출력이 변경되면 트리를 더티(dirty)로 표시
+* &lbrack;렌더링&rbrack; 메시 전환 시 재질 값과 렌더링 설정 유지
+* &lbrack;렌더링&rbrack; 정확한 참조 구조를 사용하여 계산할 트리 노드를 계산합니다
+* &lbrack;Scripting&rbrack; render_scene에 텍스처 타일링 매개 변수를 적용합니다
+* &lbrack;Scripting&rbrack; 내보내기 중 문제가 발생하면 실행하지 마십시오
+* &lbrack;Scripting&rbrack; import_images()가 가져온 레이어를 반환하는지 확인
+* &lbrack;스크립팅&rbrack; 이미지 자산 참조에 대한 이미지 변경 설정이 실패함
+* &lbrack;Scripting&rbrack; 로그 패널에 Python 스크립트 오류 표시
+* &lbrack;Scripting&rbrack; get_filters()가 동적 필터를 반환하지 않음
+* &lbrack;Thumbnail&rbrack; 축소판 생성 시 잠재적인 충돌 수정
+* &lbrack;Thumbnail&rbrack; 레이아웃이 변경되면 축소판 생성기를 다시 만듭니다.
+* &lbrack;UI&rbrack; 자산을 변경하면 Height 비율을 슬라이더 최대 값으로 설정할 수 있습니다.
+* &lbrack;UI&rbrack; 텍스처에서 그리면 텍스처 피커가 실시간으로 업데이트됩니다
+* &lbrack;UI&rbrack; 최대화되지 않은 채 전체 화면 모드로 들어가는 것이 이제 전체 창을 채웁니다.
+* &lbrack;UI&rbrack; Substance 매거진에 대한 끊어진 링크 수정
+* &lbrack;UI&rbrack; 내보내기 팝업 여백 수정
+* &lbrack;UI&rbrack; 섹션 제목 크기 수정
+* &lbrack;UI&rbrack; 문자열의 오타 수정
+* &lbrack;UI&rbrack; 이동 패널을 왼쪽 보조 화면으로 수정
+* &lbrack;UI&rbrack; Linux 파일 대화 상자에서 이제 GTK 플러그인을 사용합니다.
+* &lbrack;UI&rbrack; 클릭이 빠른 접근자를 통과하지 못하도록 방지
+* &lbrack;UI&rbrack; 이모지 표시 시 충돌 방지
+* &lbrack;UI&rbrack; .ssa 파일의 이름을 &#39;Adobe Substance 3D Sampler 보관&#39;(버전 또는 Beta 없음)으로 바꾸기
+* &lbrack;UI&rbrack; 마우스 사용 시 깜박임 감속 복원
+* &lbrack;UI&rbrack; &#39;새 재질 만들기&#39; 대화 상자의 작은 수정
+
 ### **6.0.4**
 
 *(릴리스: 2026년 9월 24일)*
 
-**변경됨**
-[엔진] Substance 엔진을 9.6.1로 업데이트
+**변경됨**&lbrack;엔진&rbrack; Substance 엔진을 9.6.1로 업데이트
 
-**고정**
-엠보스 마스크에 이미지를 추가할 때 [레이어] 충돌
-[보안] 일반 수정 사항
+엠보스 마스크에 이미지를 추가할 때 **고정**&lbrack;레이어&rbrack; 충돌(&lbrack;보안&rbrack;)
 
 ### **6.0.3**
 
@@ -35,7 +148,7 @@ ht-degree: 0%
 
 **고정:**
 
-[렌더링] 잘못된 NVIDIA 드라이버에 대한 임시 해결 방법을 되돌립니다.
+&lbrack;Rendering&rbrack; 결함이 있는 NVIDIA 드라이버에 대한 임시 해결 방법 되돌리기
 
 ### **6.0.2**
 
@@ -181,9 +294,9 @@ ht-degree: 0%
 
 **고정:**
 
-* &lbrack;Application&rbrack; 레이어 스택에 재질을 삽입하면 macOS에서 충돌이 발생할 수 있습니다
+* &lbrack;Application&rbrack; 레이어 스택에 재질을 삽입하면 macOS에서 충돌이 발생할 수 있습니다.
 * &lbrack;Application&rbrack; macOS에서 로드가 많을 때 가능한 충돌
-* &lbrack;응용 프로그램&rbrack; 비디오 메모리가 가득 찼을 때 레이어를 추가할 때 충돌이 발생할 수 있습니다.
+* 비디오 메모리가 가득 찼을 때 레이어를 추가할 때 가능한 충돌(&lbrack;Application&rbrack;)
 * 프로젝트를 열 때 가능한 충돌 &lbrack;Application&rbrack;
 * &lbrack;Captis&rbrack; 자동 강도 보정 직후 자동 포커스가 실행되는 경우 실패
 * &lbrack;Captis&rbrack; 첫 번째 캡처 후 안정성 및 성능 문제
@@ -282,11 +395,11 @@ ht-degree: 0%
 
 **고정:**
 
-* &lbrack;2D 보기&rbrack; Substance 필터를 사용할 때 &#39;실제 비율로 표시&#39;를 선택하면 작동하지 않을 수 있습니다.
+* &lbrack;2D 보기&rbrack; Substance 필터를 사용할 때 &#39;실제 비율로 표시&#39; 선택이 작동하지 않을 수 있습니다.
 * &lbrack;3D 캡처&rbrack; Svg 파일이 파일 선택기에 나열되지만 지원되지 않음
-* &lbrack;3D View&rbrack; 셰이더 설정의 방출 강도 매개 변수가 작동하지 않습니다.
-* &lbrack;3D View&rbrack; 때때로 새 에셋을 생성할 때 메시 위치가 잘못되는 경우가 있습니다
-* &lbrack;3D 보기&rbrack; 경로 추적 렌더링으로 전환하면 지원되지 않는 하드웨어에서 충돌이 발생합니다.
+* &lbrack;Shader 설정의 3D 보기 강도 매개 변수가 작동하지 않습니다.
+* &lbrack;3D 보기&rbrack; 때때로 새 에셋을 생성할 때 메시 위치가 잘못되는 경우가 있습니다
+* 지원되지 않는 하드웨어에서 3D 보기 추적 렌더링 충돌으로 전환(&lbrack;&rbrack;)
 * 크기를 설정하지 않고 수동 측정 팝업을 닫으면 &lbrack;응용 프로그램(&amp;r)
 * &lbrack;응용 프로그램(&amp;r); 충돌
 * &lbrack;응용 프로그램&rbrack; 바탕 화면을 표시할 때 Windows에서 멈춤(Windows 키 + D 키보드 단축키)
@@ -396,10 +509,10 @@ ht-degree: 0%
 * 메시 재구성 단계 중 Sampler을 종료하면 &lbrack;3D 캡처&rbrack; 충돌
 * &lbrack;3D 보기&rbrack; 계산 시간이 0ms로 표시되는 경우가 있습니다.
 * &lbrack;3D 보기&rbrack; 직교에서 원근감으로 투영을 변경하면 뷰포트가 회색으로 바뀝니다.
-* &lbrack;응용 프로그램&rbrack; GPU 기능 확인 시 시작 시 충돌 발생
+* GPU 기능 확인 시 시작 시 &lbrack;Application&rbrack; 충돌
 * 설치 중 &lbrack;Application&rbrack; 충돌
-* &lbrack;응용 프로그램 &rbrack; 메타데이터 필드를 마우스 오른쪽 단추로 클릭한 후 종료할 때 충돌 발생
-* 운영 체제 파일 탐색기에서 SBSAR을 열 때 &lbrack;Application&rbrack; 환경 조명이 누락됨
+* 메타데이터 필드를 마우스 오른쪽 버튼으로 클릭한 후 종료할 때 &lbrack;Application&rbrack; 충돌
+* 운영 체제 파일 탐색기에서 SBSAR을 열 때 &lbrack;Application&rbrack; 환경 조명 누락
 * &lbrack;응용 프로그램&rbrack; Sampler이 실행 중일 때 .sbsar을 열면 텍스처 타일링 설정이 변경됩니다
 * &lbrack;Captis&rbrack; 일부 메타데이터가 캡처 단계 간에 전송되지 않을 수 있습니다.
 * &lbrack;Captis&rbrack; 생성된 자산의 이름이 메타데이터 필드에 입력된 이름이 아닙니다
@@ -409,7 +522,7 @@ ht-degree: 0%
 * 업스케일 필터를 사용할 때 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; 이전 이미지가 있는 프로젝트를 Material로 업데이트하면 재질이 모두 검은색으로 바뀝니다.
 * 에셋을 만든 후 즉시 레이어 스택을 트위킹하면 렌더링이 중단됩니다.
-* &lbrack;Scripting&rbrack; 프로젝트에 에셋이 없으면 자동 저장 플러그인이 충돌합니다.
+* &lbrack;Scripting&rbrack; 프로젝트에 에셋이 없는 경우 자동 저장 플러그 인 충돌
 * 브러시 도구 모음에 &lbrack;도구&rbrack; 브러시 크기 값이 없습니다.
 * &lbrack;UI&rbrack; 응용 프로그램 언어를 변경해도 홈 화면의 일부 레이블이 업데이트되지 않습니다
 * &lbrack;UI&rbrack; 슬라이더 텍스트 필드에서 Esc 또는 Enter 키를 눌러도 포커스가 손실되지 않습니다.
@@ -489,7 +602,7 @@ ht-degree: 0%
 
 **고정:**
 
-* &lbrack;Layers&rbrack; 회색조 마스크 페인팅이 작동하지 않으며, [복제 도장], [페인트 비틀기], [내용 인식 채우기]와 같은 도구에 영향을 줍니다
+* &lbrack;Layers&rbrack; 회색조 마스크 페인팅이 작동하지 않으며, 복제 스탬프, 페인트 뒤틀기, 내용 인식 채우기와 같은 도구에 영향을 줍니다
 
 ### **4.5.0 GRUYERE**
 
@@ -545,8 +658,8 @@ ht-degree: 0%
 * .sbs/.sbsar를 내보낼 때 가져온 이미지에서 생성된 불투명도 채널(&lbrack;Export&rbrack;)
 * &lbrack;Filters&rbrack; 업스케일은 입력 레이어에 따라 충돌 가능합니다.
 * 서비스에서 예기치 않은 결과를 받았을 때 가능한 충돌(&lbrack;Generative AI&rbrack;)가 있습니다.
-* &lbrack;Scripting&rbrack; 환경 변수에서 플러그인을 자동 로드할 때 충돌함
-* &lbrack;Scripting&rbrack; API를 사용하여 출력 사용을 할당할 때 충돌이 발생할 수 있습니다.
+* 환경 변수에서 플러그인을 자동으로 로드할 때 &lbrack;Scripting&rbrack; 충돌
+* &lbrack;Scripting&rbrack; API를 사용하여 출력 사용을 할당할 때 가능한 충돌
 
 ### **4.3.3 EMPANADA**
 
@@ -559,16 +672,16 @@ ht-degree: 0%
 
 **고정:**
 
-* macOS에서 &lbrack;3D 캡처&rbrack; 기본 색상이 잘못될 수 있습니다.
-* &lbrack;3D 캡처&rbrack; 새 버전을 처리할 때 충돌 발생
-* &lbrack;3D 캡처&rbrack; 후처리 단계가 macOS에서 충돌할 수 있음
-* &lbrack;3D 캡처&rbrack; 메시 변형 레이어가 잘못 렌더링될 수 있습니다
-* &lbrack;Application&rbrack;에서 이전 인스턴스가 내보내는 동안 Sampler을 시작할 때 충돌이 발생합니다
+* &lbrack;3D 캡처&rbrack; 기본 색상이 macOS에서 잘못될 수 있습니다.
+* 새 버전을 처리할 때 &lbrack;3D 캡처&rbrack; 충돌
+* &lbrack;3D 캡처&rbrack; 후처리 단계는 macOS에서 충돌 가능
+* &lbrack;3D 캡처&rbrack;메시 변환 레이어가 잘못 렌더링될 수 있습니다
+* 이전 인스턴스가 내보내는 동안 Sampler을 시작할 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; Sampler이 처음으로 시작되면 잠시 응답하지 않습니다
 * &lbrack;내보내기&rbrack; 비등방성 각도 맵이 내보내지지 않음
 * &lbrack;Filters&rbrack; 레이어 스택에 천 직조를 추가하면 충돌이 발생할 수 있습니다.
-* &lbrack;Filters&rbrack; 레이어 스택에 엠보스를 추가하면 충돌이 발생할 수 있습니다.
-* 32비트 이미지를 사용할 때 &lbrack;Filters&rbrack; 내용 인식 채우기가 충돌함
+* &lbrack;필터&rbrack; 레이어 스택에 엠보스를 추가하면 충돌이 발생할 수 있습니다.
+* 32비트 이미지 사용 시 &lbrack;Filters&rbrack; 내용 인식 채우기 충돌
 * &lbrack;Filters&rbrack; 엠보스: 아래 레이어의 불투명도가 완전히 무시되지 않음
 * &lbrack;Filters&rbrack; 채우기: Designer 및 Painter에서 혼합 모드가 작동하지 않음
 * &lbrack;Filters&rbrack; 자수: 자동 색상 선택이 해제됨
@@ -642,10 +755,10 @@ ht-degree: 0%
 **고정:**
 
 * &lbrack;2D 보기&rbrack; 마우스 휠을 사용한 확대/축소가 244%에서 차단됨
-* &lbrack;Application&rbrack;은 그래픽 API를 초기화할 때 시작할 때 충돌합니다.
-* 프로젝트 이름에 # 문자가 포함된 경우 &lbrack;Application&rbrack;Crash
-* &lbrack;응용 프로그램&rbrack; 이전 프로젝트를 열 때 충돌이 발생할 수 있습니다.
-* &lbrack;응용 프로그램&rbrack; 현재 프로젝트를 다시 열면 충돌이 발생할 수 있습니다
+* 그래픽 API를 초기화할 때 &lbrack;Application&rbrack; 충돌 시작 시
+* 프로젝트 이름에 # 문자가 포함된 경우 &lbrack;Application&rbrack; 충돌
+* &lbrack;Application&rbrack; 이전 프로젝트를 열 때 가능한 충돌
+* &lbrack;응용 프로그램&rbrack; 현재 프로젝트를 다시 열면 충돌이 발생할 수 있습니다.
 * &lbrack;Application&rbrack; 저장되지 않은 경우 프로젝트를 닫을 때 일부 프로젝트 변경 사항이 등록되지 않으며 경고 없이 유실됩니다
 * 동일한 이름의 파일을 여러 개 사용할 때 &lbrack;Export&rbrack; .sbs/.sbsar 내보내기 문제
 * &lbrack;Export&rbrack; 내보낸 회색 음영 이미지 .sbs/.sbsar 파일의 색상 공간이 잘못되었습니다.
@@ -672,23 +785,23 @@ ht-degree: 0%
 
 * &lbrack;3D 캡처&rbrack; 정렬 후 &quot;뒤로&quot;를 클릭하면 &quot;다음&quot;이 포인트 클라우드를 업데이트하지 않음
 * 프로젝트에 추가된 후 구멍과 함께 표시된 &lbrack;3D 캡처&rbrack; 메시
-* &lbrack;응용 프로그램(&amp;r); 3D 캡처 후 전체 화면 모드를 종료하면 충돌이 발생합니다.
-* &lbrack;응용 프로그램&rbrack;이 제작된 이미지 파일과 충돌합니다.
+* 3D 캡처 후 전체 화면 모드를 종료할 때 &lbrack;Application&rbrack; 충돌
+* 제작된 이미지 파일이 있는 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; Sampler을 종료할 때 &#39;모든 라이브러리&#39;에 있는 경우 다시 시작할 때 [에셋] 패널이 비어 있게 됩니다
 * 자료를 내보낼 때 &lbrack;Application&rbrack; 메모리 누수
-* &lbrack;Application&rbrack; 이전 Sampler 버전에서 프로젝트 저장을 열면 충돌이 발생할 수 있습니다
-* &lbrack;Application&rbrack; 3D 메시 변환 실패 시 잠재적 충돌
-* &lbrack;Application&rbrack; Sampler 실행 중 .sbsar를 열 때 자동 충돌
-* &lbrack;Export&rbrack; 사용자 정의 사용으로 .sbs/.sbsar 파일을 내보낼 때 충돌함
-* &lbrack;Export&rbrack; 내보낸 표준 맵은 사용자 설정에 관계없이 항상 DirectX 상태입니다.
-* &lbrack;내보내기&rbrack; macos에서 3D 오브젝트를 FBX 파일로 내보내는 기능이 작동하지 않습니다
-* 자수 필터가 있는 레이어 스택을 .sbs/.sbsar 파일로 내보낼 때 &lbrack;Export&rbrack;의 불일치
+* &lbrack;Application&rbrack; 이전 Sampler 버전에서 프로젝트 저장을 열면 충돌이 발생할 수 있습니다.
+* 3D 메시 변환 실패 시 잠재적 충돌 &lbrack;Application&rbrack;
+* Sampler이 실행 중일 때 .sbsar를 열 때 &lbrack;Application&rbrack; 자동 충돌
+* 사용자 지정 용도로 .sbs/.sbsar 파일을 내보낼 때 &lbrack;Export&rbrack; 충돌
+* &lbrack;Export&rbrack; 내보낸 노멀 맵은 사용자 설정에 관계없이 항상 DirectX 상태입니다.
+* &lbrack;내보내기&rbrack; macos에서 3D 개체를 FBX 파일로 내보내기가 작동하지 않습니다
+* 자수 필터가 있는 레이어 스택을 .sbs/.sbsar 파일로 내보낼 때 &lbrack;Export&rbrack;의 불일치가 발생합니다
 * &lbrack;내보내기&rbrack; 때때로 .sbs/.sbsar 파일 내보내기가 작동하지 않습니다
 * &lbrack;Export&rbrack; .sbs/.sbsar 파일 이미지를 내보낼 때 비트 심도가 올바르지 않은 경우가 있습니다.
 * &lbrack;Layers&rbrack; 스플래터 레이어를 보이지 않게 하면 첫 번째 하위 레이어가 대신 렌더링됩니다.
-* &lbrack;Layers&rbrack; 명도/대비 레이어에서 마스크를 로드할 때 충돌 발생
+* 명도/대비 레이어에서 마스크를 로드할 때 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; 레이어 삭제 후 잘못된 오류 메시지가 표시됨
-* 에셋을 다운그레이드할 때 &lbrack;Layers&rbrack; 충돌이 발생할 수 있습니다
+* 에셋을 다운그레이드할 때 가능한 충돌 &lbrack;Layers&rbrack;
 * &lbrack;Layers&rbrack; 일부 출력은 [채널 설정] 패널에서 강제로 사용하지 않으면 입력에 연결되지 않습니다
 * &lbrack;물리적 크기&rbrack; 참조 레이어 드롭다운이 실수로 재설정될 수 있음
 * &lbrack;UI&rbrack; 템플릿 정보 가져오기 아이콘을 업데이트해야 합니다.
@@ -700,33 +813,33 @@ ht-degree: 0%
 
 **추가됨 :**
 
-* &lbrack;Content&rbrack; Image to Material - 일반 맵에서 마이크로디테일 생성 개선
+* &lbrack;Content&rbrack; Image to Material - 노멀 맵에서 마이크로디테일 생성 개선
 * &lbrack;Content&rbrack; Image to Material - 새로운 흐림 강도 매개 변수
 * &lbrack;Layers&rbrack; 이미지 가져오기 레이어에 이미지를 추가할 수 있습니다.
 * 이미지 가져오기 레이어에서 제거(&lbrack;Layers&rbrack;)
 * &lbrack;Layers&rbrack; 이제 잘못된 레이어를 삭제할 수 있습니다.
 * &lbrack;2D 보기&rbrack; 채널을 다시 순환하는 Shift+C 단축키
 * &lbrack;3D 캡처&rbrack; 사용자가 20개 미만의 이미지를 가져올 때 경고 알림 표시
-* &lbrack;응용 프로그램&rbrack; 기본 질감 타일링 값을 설정하는 새 환경 설정
+* &lbrack;응용 프로그램&rbrack; 기본 질감 텍스처 타일링 값을 설정하는 새 환경 설정
 * &lbrack;Onboarding&rbrack; Image to Material(AI) 및 Upscale에 대한 자습서 UI 업데이트
 * &lbrack;Scripting&rbrack; 3D 캡처 API: Capture3dState가 정렬되도록 설정된 경우 DatasetInfo에 더 많은 데이터가 있습니다.
 * &lbrack;Scripting&rbrack; create_asset()에 대한 새 select_asset 인수. 새 함수: wait_for_computation() 및 clear_render_cache()
 
 **고정:**
 
-* 자르기 영역이 매우 작을 때 &lbrack;Layers&rbrack;가 충돌함
-* &lbrack;Layers&rbrack; 자르기 필터를 추가하거나 수정할 때 충돌이 발생함
+* 자르기 영역이 매우 작을 때 &lbrack;Layers&rbrack; 충돌
+* 자르기 필터를 추가하거나 수정할 때 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; 자르기 영역을 정사각형으로 만들면 잘못된 재질 출력 해상도가 나옵니다
 * 여러 레이어가 비활성화된 경우 &lbrack;Layers&rbrack; 출력이 때때로 사라지는 경우
 * &lbrack;Layers&rbrack; 렌더 캐시가 이미지-재질(AI) 및 업스케일 필터와 함께 제대로 무효화되지 않을 수 있습니다.
 * 경고 팝업에서 &quot;이 메시지를 다시 표시하지 않음&quot;을 선택할 때 &lbrack;Layers&rbrack; Unable to add Upscale filter
 * &lbrack;Layers&rbrack; 수정 후 자수 필터에서 이미지를 복원할 수 없음
-* &lbrack;Export&rbrack; 표준 형식을 변경할 때 내보낸 표준 맵 해상도가 변경됩니다.
+* &lbrack;Export&rbrack; 일반 포맷을 변경하면 내보낸 노멀 맵 해상도가 변경됩니다.
 * &lbrack;내보내기&rbrack; 환경을 내보낼 때 &quot;\_environment&quot; 파일 이름 접미어를 제거합니다.
-* &lbrack;Export&rbrack; 레이어 스택에 뒤틀기 변형 레이어가 있는 경우 .sbsar 파일을 내보낼 수 없습니다
-* &lbrack;2D View&rbrack; 해상도 변경 시 &quot;화면에 맞추기&quot;가 작동하지 않음
+* &lbrack;Export&rbrack; 레이어 스택에 비틀기 변환 레이어가 있는 경우 .sbsar 파일을 내보낼 수 없습니다.
+* &lbrack;2D 보기&rbrack; 해상도 변경 시 &quot;화면에 맞추기&quot;가 작동하지 않음
 * &lbrack;Application&rbrack; 계산 중에 응용 프로그램 창을 닫은 후 응용 프로그램 프로세스가 계속 실행 중일 수 있습니다
-* &lbrack;응용 프로그램(&amp;r); 종료 시 충돌
+* &lbrack;종료 시 응용 프로그램 &rbrack; 충돌
 * &lbrack;응용 프로그램&rbrack; GPU 가속 신경망을 전환할 때 렌더링 캐시를 무효화합니다.
 * &lbrack;Scripting&rbrack; 플러그인을 기존 패널 이름으로 지정하면 예기치 않은 동작이 발생합니다
 * &lbrack;UI&rbrack; 도구 설명이 있는 항목을 클릭하면 다시 시작할 때까지 도구 설명이 사라집니다
@@ -749,20 +862,20 @@ ht-degree: 0%
 * &lbrack;재질 생성 템플릿&rbrack; 가져온 이미지 중 일부를 사용할 수 없는 경우 피드백 제공
 * &lbrack;재료 생성 템플릿&rbrack; 이미지 크기가 일관되지 않을 때 경고
 * &lbrack;재료 생성 템플릿&rbrack; 새 경고 및 도구 설명
-* &lbrack;Layers&rbrack; 레이어 스택의 레이어 해상도를 표시합니다.
+* &lbrack;Layers&rbrack; 레이어 스택 레이어의 해상도를 표시합니다.
 * 이제 &lbrack;Layers&rbrack; 레이어 계산 해상도를 문서 크기 또는 입력 크기로 설정할 수 있습니다
 * &lbrack;Layers&rbrack; 레이어 스택의 레이어 해상도 표시
 * &lbrack;Layers&rbrack; 해당되는 경우 레이어 해상도 정책을 문서 또는 레이어 입력으로 전환합니다.
 * &lbrack;Layers&rbrack; 업스케일 필터가 수동으로 추가되면 사용자에게 경고하고 몇 가지 문서를 제공합니다.
 * &lbrack;Layers&rbrack; 선형 업스케일을 수행할 때 사용자에게 경고하고 대신 업스케일 필터를 사용하도록 제안합니다.
-* 이제 레이어 스택을 조정할 때 렌더링 시간을 개선하기 위해 &lbrack;Layers&rbrack; AI(Image to Material) 레이어 계산을 더 빨리 취소할 수 있습니다
-* 이제 레이어 스택을 조정할 때 렌더링 시간을 개선하기 위해 &lbrack;Layers&rbrack; 업스케일 레이어 계산을 더 빠르게 취소할 수 있습니다
-* &lbrack;Export&rbrack; 내보낸 텍스처의 재정의 해상도 허용
+* 이제 레이어 스택 조정 시 렌더링 시간을 개선하기 위해 &lbrack;Layers&rbrack; AI(Image to Material) 레이어 컴퓨팅을 더 빨리 취소할 수 있습니다
+* 이제 레이어 스택 조정 시 렌더링 시간을 개선하기 위해 &lbrack;Layers&rbrack; 업스케일 레이어 계산을 더 빠르게 취소할 수 있습니다
+* &lbrack;내보내기&rbrack; 내보낸 텍스처의 재정의 해상도 허용
 * 이제 내보낼 &lbrack;내보내기&rbrack; 채널 목록이 정렬됩니다.
 * &lbrack;Export&rbrack; 내보낼 채널 목록에 채널 해상도 표시
 * &lbrack;응용 프로그램&rbrack; GPU 가속 신경망을 활성화하거나 비활성화하는 새 환경 설정
 * &lbrack;UI&rbrack; 해상도 드롭다운 향상
-* &lbrack;UI&rbrack; 메쉬 변환, 메쉬 포스트 프로세스 및 직조 필터용 새 아이콘
+* &lbrack;UI&rbrack; 메시, 메시 포스트 프로세스 및 직조 필터에 대한 새로운 아이콘
 * &lbrack;UI&rbrack; &quot;공유&quot; 패널의 이름을 &quot;내보내기&quot;로 변경
 * &lbrack;스크립팅&rbrack; 내보내기 API에 레이어 출력 해상도 추가
 * &lbrack;Scripting&rbrack; 이미지 가져오기 API에 자르기, 확대 및 문서 크기 추가
@@ -774,13 +887,13 @@ ht-degree: 0%
 
 * &lbrack;3D 캡처&rbrack; 정렬 설정 매개변수의 정밀도 옵션 이름 개선
 * &lbrack;응용 프로그램&rbrack; 16차원이 아닌 이미지를 가져오면 충돌이 발생할 수 있습니다.
-* 프로젝트 패널에서 에셋을 복제할 때 &lbrack;Application&rbrack;가 충돌함
-* 프로젝트 패널에서 에셋을 전환할 때 &lbrack;Application&rbrack;가 충돌함
+* 프로젝트 패널에서 에셋을 복제할 때 &lbrack;Application&rbrack; 충돌
+* 프로젝트 패널에서 에셋을 전환할 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Content&rbrack; Snow 필터에 대한 사용자 정의 마스크 페인팅이 제대로 작동하지 않습니다
 * &lbrack;노출된 매개변수&rbrack; 재료를 전환할 때 노출된 매개변수 변경 사항이 손실될 수 있습니다.
 * &lbrack;Interoperability&rbrack; 내보내기 패널에서 자료를 보내면 충돌이 발생할 수 있습니다
 * &lbrack;Layers&rbrack; 내용 인식 채우기는 단일 이미지 입력에서 재료 입력으로 전환할 때 계산을 중지합니다.
-* &lbrack;Layers&rbrack; 재질이 포함된 환경 조명을 복제한 후 충돌
+* 재질이 포함된 환경 조명을 복제한 후 &lbrack;Layers&rbrack; 충돌
 * 이미지 파일의 이름이 바뀐 경우 이미지 가져오기 레이어가 [속성] 패널에 잘못된 이미지 이름을 표시함(&lbrack; Layers&rbrack;)
 * &lbrack;Layers&rbrack; 비활성 레이어에 회전자가 표시되는 경우가 있습니다
 * &lbrack;Layers&rbrack; 때때로 이미지 가져오기 레이어에서 이미지의 출력 사용을 변경할 수 없습니다
@@ -811,34 +924,34 @@ ht-degree: 0%
 **고정:**
 
 * 3D 캡처 렌더러 실패 시 3D 캡처(&lbrack;&rbrack; Applications 충돌)
-* 이미지를 로드할 수 없을 때 &lbrack;3D 캡처&rbrack; 충돌
-* 메시 재구성 단계에 도달하면 &lbrack;3D 캡처&rbrack;이 충돌합니다
+* 이미지를 로드할 수 없는 경우 &lbrack;3D 캡처&rbrack; 충돌
+* 메시 재구성 단계에 도달할 때 &lbrack;3D 캡처&rbrack; 충돌
 * 테두리 상자 크기를 조정할 때 &lbrack;3D 캡처&rbrack; 충돌
 * &lbrack;3D 캡처&rbrack; 규칙에 따라 마스크를 가져오면 마스크가 제대로 할당되지 않습니다
 * 테두리 상자를 조정할 때 &lbrack;3D 캡처&rbrack; 렌더링 문제가 발생합니다.
 * &lbrack;3D 캡처&rbrack; 3D 캡처 사후 처리 중 버전 전환과 렌더링 옵션 전환이 느립니다.
 * &lbrack;3D 캡처&rbrack; 3D 캡처 후처리 단계 중 버전 간 전환이 중단되는 경우가 있습니다.
-* &lbrack;응용 프로그램(&amp;r); 시작 시 충돌
-* 이름이 변경된 재질을 복제할 때 &lbrack;Application&rbrack;가 충돌함
-* &lbrack;Application&rbrack;에서 종속성 폴더 없이 레거시 .alch 프로젝트를 열 때 충돌이 발생함
-* &lbrack;Application&rbrack; 화면을 플러그/뽑거나 컴퓨터가 절전 모드로 전환되거나 원격으로 액세스될 때 충돌이 발생합니다.
-* 비영구 자산 관리와 관련된 &lbrack;Application&rbrack; 충돌 및 메모리 누수
+* 시작 시 &lbrack;Application&rbrack; 충돌
+* 이름이 변경된 재질을 복제할 때 &lbrack;Application&rbrack; 충돌
+* 종속성 폴더 없이 레거시 .alch 프로젝트를 열 때 &lbrack;Application&rbrack; 충돌
+* 화면을 플러그/뽑거나 컴퓨터를 절전 상태로 전환하거나 원격으로 액세스할 때 &lbrack;Application&rbrack; 충돌
+* 비영구 자산 관리와 관련된 &lbrack;응용 프로그램&rbrack; 충돌 및 메모리 누수
 * &lbrack;내보내기&rbrack; 텍스처를 포함하거나 참조하는 3D 개체 파일 유형에 대한 재질 형식 선택을 비활성화해야 합니다.
-* &lbrack;Export&rbrack; 3D 오브젝트 내보내기 중 문제가 발생하면 충돌함
-* &lbrack;Export&rbrack; .sbs/.sbsar 파일을 내보낼 때 충돌함
-* &lbrack;Export&rbrack;에서 레이블은 같지만 파일 이름은 동일하지 않은 사용자 정의 사전 설정을 가져올 때 충돌이 발생합니다
-* &lbrack;내보내기&rbrack; 환경 빛을 .sbs/.sbsar 파일로 내보내는 기능이 작동하지 않는 경우가 있습니다
+* 3D 오브젝트 내보내기 중 문제가 발생하는 경우 &lbrack;Export&rbrack; 충돌
+* .sbs/.sbsar 파일을 내보낼 때 &lbrack;Export&rbrack; 충돌
+* 동일한 레이블이 있지만 파일 이름은 동일하지 않은 사용자 정의 사전 설정을 가져올 때 &lbrack;Export&rbrack; 충돌
+* &lbrack;내보내기&rbrack; .sbs/.sbsar 파일로 환경 조명 내보내기가 작동하지 않는 경우가 있습니다.
 * &lbrack;Export&rbrack; Gltf/Glb export는 base64의 텍스처를 인코딩합니다.
 * &lbrack;Export&rbrack; Name 텍스트 필드가 다시 포커싱할 때 작동하지 않음
 * 이미지를 재질(AI 지원) 레이어로 .sbs/.sbsar 파일로 내보낼 때 &lbrack;내보내기&rbrack; 타일링 보존이 작동하지 않음
 * &lbrack;Export&rbrack; gltf를 내보내고 파일을 바꿀 때 바꿀 파일 목록이 올바르지 않습니다.
 * &lbrack;노출된 매개 변수&rbrack; 임의 시드는 내보낸 .sbs/.sbsar 파일에서 작동하지 않습니다.
-* &lbrack;Layers&rbrack; 내용 인식 채우기를 두 번째로 추가할 때 때때로 충돌합니다.
-* 레이어 스택을 계산할 때 &lbrack;Layers&rbrack; 충돌
+* &lbrack;Layers&rbrack; 내용 인식 채우기를 두 번째로 추가할 때 가끔씩 충돌
+* 레이어 스택 계산 시 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; AI(Image to Material) 디스크 캐시가 작동하지 않음
-* &lbrack;Layers&rbrack; 레이어 트위킹 시 충돌이 발생할 수 있음
+* 레이어를 수정할 때 가능한 충돌(&lbrack;Layers&rbrack;)
 * &lbrack;성능&rbrack; 메모리 누수
-* &lbrack;프로젝트(&amp;r); 프로젝트 저장 시 충돌 발생
+* 프로젝트를 저장할 때 &lbrack;Project&rbrack; 충돌
 * &lbrack;프로젝트&rbrack; 동일한 프로젝트를 한 행에 두 번 가져오면 에셋이 중복됨
 * 아이콘만 있는 라운디드 버튼(&lbrack;UI&rbrack;)이 올바르게 렌더링되지 않음
 
@@ -908,34 +1021,34 @@ ht-degree: 0%
 * &lbrack;3D 캡처&rbrack; 데이터 집합 정렬 단계에서 이미지 크기가 수정되었습니다.
 * &lbrack;3D 캡처&rbrack; UV 감싸기 해제 후 중복 정점 제거
 * &lbrack;3D 캡처&rbrack; MacOS - 3D 캡처가 있는 경우 감지 개선
-* 이미지를 가져오는 동안 3D 캡처 창을 닫을 때 &lbrack;3D 캡처&rbrack;가 충돌함
-* &lbrack;3D 캡처&rbrack; 새 버전을 생성할 때 충돌함
-* &lbrack;3D 캡처&rbrack; 뷰어에서 3D 개체를 로드하려고 할 때 충돌이 발생합니다
-* &lbrack;3D 캡처&rbrack; UTF8 문자가 아닌 경로를 사용할 때 충돌 발생
+* 이미지를 가져오는 동안 3D 캡처 창을 닫을 때 &lbrack;3D 캡처&rbrack; 충돌
+* 새 버전을 생성할 때 &lbrack;3D 캡처&rbrack; 충돌
+* 뷰어에서 3D 개체를 로드하려고 할 때 &lbrack;3D 캡처&rbrack; 충돌
+* UTF8 문자가 아닌 경로를 사용할 때 &lbrack;3D 캡처&rbrack; 충돌
 * &lbrack;3D 캡처&rbrack; 적중 및 팁 오타
 * &lbrack;3D 캡처&rbrack; 메시는 더 이상 단위 큐브에 맞게 크기가 조정되지 않습니다.
-* &lbrack;3D 캡처&rbrack; 렌더링 중 3D 캡처를 닫을 때 충돌 방지
+* &lbrack;3D 캡처&rbrack; 렌더링하는 동안 3D 캡처를 닫을 때 충돌 방지
 * &lbrack;3D 캡처&rbrack; 마스크를 제거하면 이미지가 사라집니다.
-* &lbrack;응용 프로그램&rbrack; 한 에셋을 두 번 동시에 가져올 때 충돌이 발생합니다.
+* 에셋을 두 번 동시에 가져올 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; 백업하지 않은 자산을 프로젝트를 열 때 자산의 이전 버전을 백업합니다.
 * &lbrack;응용 프로그램&rbrack;모든 맵이 베이크되지 않은 경우 베이킹된 맵을 올바르게 캐시합니다.
-* 3D 개체가 표시되면 &lbrack;Application&rbrack; Fullscreen이 충돌합니다.
+* 3D 개체가 표시될 때 &lbrack;Application&rbrack; 전체 화면 충돌.
 * 프로젝트를 저장할 때 마지막 재질이 복제되는 &lbrack;Application&rbrack;
 * &lbrack;Application&rbrack; 굽기 단계 동안 메시 사후 처리 계산을 취소할 때 충돌 방지
 * &lbrack;응용 프로그램&rbrack; 현재 프로젝트를 다시 열면 변경 사항이 취소되지 않습니다.
 * &lbrack;응용 프로그램 &rbrack; 3D 오브젝트에 대한 축소판 생성 중지
-* 브러시 도구를 사용할 때 &lbrack;2D 보기&rbrack; 충돌 발생
+* 브러시 도구를 사용할 때 &lbrack;2D 보기&rbrack; 충돌
 * &lbrack;내용 인식 채우기(&amp;r) - 계산 중단 가능
 * &lbrack;Content&rbrack; Atlas Creator 필터가 불투명도 채널을 다운스케일하고 있습니다.
 * &lbrack;내보내기&rbrack; 실패 내보내기 대기열 지우기 수정
-* &lbrack;Export&rbrack; OBJ 내보내기가 예상보다 100배 작은 개체를 만듭니다.
+* &lbrack;Export&rbrack; OBJ export에서 예상보다 100배 작은 개체를 만듭니다.
 * 이제 회색 음영 채널로 가져온 &lbrack;Layers&rbrack; 색상 이미지가 회색 음영으로 간주됩니다.
-* &lbrack;Export&rbrack; FBX 파일은 타사 응용 프로그램으로 가져올 수 없습니다.
-* &lbrack;Export&rbrack; USD 파일의 셰이더 출력 이름이 올바르지 않습니다.
+* &lbrack;Export&rbrack; FBX 파일을 타사 응용 프로그램으로 가져올 수 없습니다.
+* &lbrack;USD 파일의 Export&rbrack; Shader 출력 이름이 올바르지 않습니다.
 * &lbrack;Layers&rbrack; OS 탐색기에서 이름을 변경할 때 이미지 이름이 업데이트되지 않습니다.
 * &lbrack;Scripting&rbrack; 잘못된 스크립트를 다시 로드할 때 오류 메시지를 표시합니다
 * 사용할 수 없는 경우 &lbrack;UI&rbrack; 기본 재질 버튼이 비활성화됨
-* &lbrack;UI&rbrack; 재료 생성 템플리트 창의 파일 대화상자에 액세스할 때 충돌함
+* 재질 생성 충돌 창의 파일 대화 상자에 액세스할 때 &lbrack;UI&rbrack; 템플릿
 * 레이어 패널이 닫혀 있어도 &lbrack;UI&rbrack; 빠른 접근자에 액세스할 수 있습니다.
 * &lbrack;UI&rbrack; 보내기 아이콘이 잘못 정렬됨
 * &lbrack;UI&rbrack; 혼합 아이콘을 클릭하면 레이어 아이콘이 변경됩니다.
@@ -958,9 +1071,9 @@ ht-degree: 0%
 
 **알려진 문제:**
 
-* &lbrack;3D 캡처&rbrack; FBX 및 OBJ 내보내기 다운스케일 결과
+* &lbrack;3D 캡처&rbrack; FBX 및 OBJ이 결과 축소
 * 하드웨어가 호환되지 않는 경우에도 &lbrack;3D 캡처&rbrack; 3D 캡처를 MacOS에서 사용할 수 있습니다. 설명서를 확인하십시오.
-* &lbrack;3D 캡처&rbrack;메쉬 재구성이 완료되면 충돌합니다.
+* 메시 재구성이 완료되면 &lbrack;3D 캡처&rbrack; 충돌이 수행됩니다.
 * &lbrack;레이어&rbrack; 내용 인식 채우기는 아래의 레이어를 수정하면 중단될 수 있습니다
 * &lbrack;색상 피커&rbrack; 다른 해상도의 두 번째 모니터에서 색상 선택이 작동하지 않을 수 있습니다
 * &lbrack;Content&rbrack; 모양 라이트 위젯이 구형 투영 모드에서 작동하지 않음
@@ -982,10 +1095,10 @@ ht-degree: 0%
 * &lbrack;3D 캡처&rbrack; 재구성된 메쉬의 형상 정밀도를 정의합니다
 * &lbrack;3D 캡처&rbrack; 새 버전을 만들어 메시 및 텍스처 최적화
 * &lbrack;3D 캡처&rbrack; 각 버전은 자동으로 대상 면 번호 세트로 데시메이션됩니다.
-* &lbrack;3D 캡처&rbrack; 후처리 단계는 자동으로 줄 바꿈을 풀고 텍스처를 다시 프로젝트한 다음 하이 폴리 메쉬에서 일반 Height과 AO 정보를 가져옵니다
+* &lbrack;3D 캡처&rbrack; 후처리 단계는 자동으로 텍스처의 래핑을 해제하고 다시 프로젝트한 다음 하이 폴리 메쉬에서 일반 Height 및 AO 정보를 백합니다
 * &lbrack;3D 캡처&rbrack; Sampler 프로젝트에 원래 결과 또는 버전을 추가합니다.
-* &lbrack;3D 캡처&rbrack; 기본 메시 레이어의 세부 사항을 자동으로 데시메이션하고, 래핑을 해제하고, 재투영하고, 베이킹하는 새로운 메시 후처리 레이어
-* &lbrack;3D 캡처&rbrack; 기본 메시 레이어의 비율 조정, 회전 또는 변환을 위한 새로운 메시 변환 레이어
+* &lbrack;3D 캡처&rbrack; 기본 메시 레이어의 세부 사항을 자동으로 데시메이션, 래핑 취소, 재투영 및 베이킹하는 새로운 메시 사후 프로세스 레이어
+* &lbrack;새 메시(New Mesh) 또는 3D 캡처를 회전하여 기본 메시 레이어의 비율 조정, 회전 또는 변환
 * &lbrack;내보내기&rbrack; 새 내보내기 창
 * 에셋 유형(재질, 환경 조명, 메시)에 따른 &lbrack;내보내기&rbrack; 전용 설정 및 UI
 * &lbrack;내보내기&rbrack; 메시를 USD, USDA, USDZ, glTF, glb, obj, fbx, stl로 내보냅니다.
@@ -994,25 +1107,25 @@ ht-degree: 0%
 * 이제 &lbrack;Application&rbrack; 2D 및 3D 뷰포트의 크기를 세로로 변경, 스왑 및 스택할 수 있습니다.
 * &lbrack;Application&rbrack; 추가 스타터 에셋을 추가하는 새로운 SAMPLER_RESOURCES_PATH 환경 변수
 * &lbrack;Scripting&rbrack; 시작 시 플러그인 및 스크립트를 가져오기 위해 SAMPLER_PLUGIN_PATH 및 SAMPLER_SCRIPT_PATH 환경 변수를 추가했습니다
-* &lbrack;Scripting&rbrack; 재료, 환경 조명 및 3d 오브젝트에 대한 내보내기 기능 추가
-* &lbrack;스크립팅&rbrack; 식별자, 기본값, 최소값 및 최대값, 레이블, 매개 변수에 열거형 값 추가
+* &lbrack;Scripting&rbrack; 재료, 환경 조명 및 3d 오브젝트에 대한 내보내기 함수 추가
+* &lbrack;스크립팅&rbrack; 매개 변수에 식별자, 기본값, 최소값 및 최대값, 레이블 및 열거형 값을 추가했습니다.
 * &lbrack;Scripting&rbrack; 이미지를 가져오는 동안 사용자 정의된 사용량을 입력하는 import_users 함수가 추가되었습니다.
 
 **고정:**
 
-* &lbrack;Application&rbrack;에서 최근 프로젝트를 열고 확인 대화 상자에 저장할 때 충돌이 발생합니다.
+* 최근 프로젝트를 열고 확인 대화 상자에 저장할 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;응용 프로그램&rbrack; 파일 대화 상자에서 .ssa 파일을 열 수 없습니다.
 * macOS의 배경 창에 &lbrack;Application&rbrack; 파일 대화 상자가 표시될 수 있습니다.
-* &lbrack;응용 프로그램&rbrack; 3.2 프로젝트를 열 때 잠재적 충돌
+* 3.2 프로젝트를 열 때 &lbrack;Application&rbrack; 잠재적 충돌
 * &lbrack;응용 프로그램&rbrack; 파일을 선택하면 경고를 표시하기 전에 파일 대화 상자가 닫힙니다
-* &lbrack;노출된 매개 변수&rbrack; 매개 변수 환경 조명 내보내기가 작동하지 않음
+* &lbrack;노출 매개 변수&rbrack; 매개 변수 환경 조명 내보내기가 작동하지 않음
 * &lbrack;Layers&rbrack; 레이어 스택의 &quot;여기를 클릭하여 찾아보기&quot; 링크가 더 이상 작동하지 않습니다.
 * &lbrack;Layers&rbrack; 동일한 레이어 내에서 여러 이미지를 페인팅할 때 때때로 작동하지 않습니다
 * &lbrack;Layers&rbrack; 레이어 속성에서 이미지를 설정해도 이미지 피커 축소판이 업데이트되지 않습니다
 * 레이어로 추가된 Sampler 에셋을 수정할 수 없습니다(&lbrack;Layers&rbrack;).
 * &lbrack;프로젝트&rbrack; 프로젝트를 열 때 원치 않는 에셋 업데이트
 * &lbrack;Scripting&rbrack; Windows에서 플러그인 폴더 찾기가 때때로 실패함
-* &lbrack;Scripting&rbrack; Python 스크립트에서 &#39;open_project()&#39;를 사용할 때 충돌이 발생합니다.
+* Python 스크립트에서 &#39;open_project()&#39;를 사용할 때 &lbrack;Scripting&rbrack; 충돌
 * &lbrack;Scripting&rbrack; JPEG 내보내기가 API에 없습니다.
 * &lbrack;스크립팅&rbrack; 로그 패널이 읽기 전용이 아닙니다.
 * &lbrack;Scripting&rbrack; image_picker 매개 변수 값이 작동하지 않음
@@ -1027,7 +1140,7 @@ ht-degree: 0%
 
 * &lbrack;3D 캡처&rbrack; 마스크를 사용할 때 텍스처 투영이 깨질 수 있습니다
 * &lbrack;3D 캡처&rbrack; 작은 아티팩트가 [메쉬] 변환에서 너무 작으면 개체에 나타날 수 있습니다
-* &lbrack;3D 캡처&rbrack; 내보낸 메쉬가 매우 작을 수 있습니다. 메쉬 변형의 비율을 재설정하고 다시 내보내기
+* &lbrack;3D 캡처&rbrack; 내보낸 메쉬가 매우 작을 수 있습니다. 메시 변환의 크기를 재설정하고 다시 내보냅니다
 * &lbrack;색상 피커&rbrack; 다른 해상도의 두 번째 모니터에서 색상 선택이 작동하지 않을 수 있습니다
 * &lbrack;Content&rbrack; 모양 라이트 위젯이 구형 투영 모드에서 작동하지 않음
 * &lbrack;Interoperability&rbrack; Stager로 전송된 변위가 있는 재질은 변위 컨트롤을 잃게 됩니다.
@@ -1050,7 +1163,7 @@ ht-degree: 0%
 **고정:**
 
 * 누락된 이미지를 참조하는 .sbsar 파일을 내보낼 때 &lbrack;Export&rbrack; 충돌
-* &lbrack;Export&rbrack; 손상된 이미지 파일을 참조하는 에셋을 내보낼 때 충돌이 발생합니다.
+* 손상된 이미지 파일을 참조하는 에셋을 내보낼 때 &lbrack;Export&rbrack; 충돌
 * &lbrack;Export&rbrack; 자수 레이어가 있는 .sbsar 파일을 내보내면 회색 재료가 생성됩니다
 * &lbrack;내보내기&rbrack; 재질을 .sbs/sbsar 파일로 내보내면 완전히 투명한 재질이 생성될 수 있습니다
 * &lbrack;내보내기&rbrack; 일반 형식 매개 변수가 .sbs/.sbsar 파일에 올바르게 표시되지 않음
@@ -1062,7 +1175,7 @@ ht-degree: 0%
 * &lbrack;노출된 매개 변수&rbrack; 레이어를 삭제할 때 혼합 필터를 제거해도 매개 변수가 노출되지 않습니다
 * &lbrack;노출된 매개 변수&rbrack; 텍스트 매개 변수 나누기 .sbs/.sbsar 내보내기
 * 다른 레이어 스택에 레이어 스택을 놓을 때 &lbrack;Layers&rbrack; 충돌
-* &lbrack;Layers&rbrack; 필터 로드 실패 시 충돌
+* 필터 로드 실패 시 &lbrack;Layers&rbrack; 충돌
 * 이미지 필드를 재설정할 때 &lbrack;Layers&rbrack;에서 이전 이미지를 다시 로드할 수 없음
 * &amp;lbrack Layers&rbrack; 실행 취소/다시 실행 불가;도구 변경
 * &quot;모든 설정 재설정&quot;을 클릭하면 &lbrack;Layers&rbrack; 복제 스탬프 레이어가 멈춤
@@ -1073,7 +1186,7 @@ ht-degree: 0%
 * &lbrack;Layers&rbrack; 삭제된 레이어는 여전히 [속성] 패널에 표시될 수 있습니다.
 * 프로젝트 에셋 간에 전환할 때 레이어 계산이 정지될 수 있음(&lbrack;Layers&rbrack;)
 * &lbrack;프로젝트&rbrack; 때로는 Sampler이 디스크에서 프로젝트를 열 수 없는 경우가 있습니다
-* &lbrack;2D View&rbrack; 2D 보기는 항상 [재질 출력]으로 기본 설정됩니다
+* &lbrack;2D 보기&rbrack; 2D 보기의 기본값은 항상 재질 출력으로 설정됩니다
 
 **알려진 문제:**
 
@@ -1243,7 +1356,7 @@ ht-degree: 0%
 * &lbrack;Application&rbrack; 프로젝트를 로드해도 재질 재계산이 트리거되지 않습니다.
 * &lbrack;Application&rbrack; 텍스처 가져오기 설명서 URL을 업데이트했습니다.
 * &lbrack;Content&rbrack; 복합 필터를 사용할 때 다시 로드할 때 언제 업데이트해야 하는지 묻습니다
-* 불투명도 혼합을 사용하면 Height 맵의 &lbrack;Content&rbrack; 세부 정보가 사라집니다.
+* 불투명도 혼합 사용 시 높이 맵의 &lbrack;Content&rbrack; 세부 정보가 사라짐
 * 색상 대화 상자에서 슬라이더의 텍스트 필드를 사용하여 범위를 벗어날 수 있습니다.
 * &lbrack;UI&rbrack; 사용 목록에 쓸모없는 세로 스크롤 막대가 있습니다.
 
@@ -1321,7 +1434,7 @@ ht-degree: 0%
 * &lbrack;물리적 크기&rbrack; 확대/축소 드롭다운 수준의 새로운 &quot;물리적 크기에 맞추기&quot; 옵션
 * &lbrack;물리적 크기&rbrack; 2D 보기에 물리적 크기 표시
 * &lbrack;물리적 크기&rbrack; 3D 뷰포트에 물리적 크기 표시
-* &lbrack;물리적 크기&rbrack; 이미지 가져오기 대화 상자에서 가져온 물리적 크기 맵이 있는 경우 Height 깊이 표시
+* &lbrack;물리적 크기&rbrack; 이미지 가져오기 대화 상자에서 가져온 높이 맵이 있는 경우 물리적 크기 깊이를 표시합니다
 * &lbrack;물리적 크기&rbrack; 에셋 컨텍스트 메뉴에 물리적 크기 표시
 * &lbrack;물리적 크기&rbrack; 환경 설정에서 길이 단위 설정
 * 물리적 비율에 대한 &lbrack;물리적 크기&rbrack; 내보내기 텍스처
@@ -1346,21 +1459,21 @@ ht-degree: 0%
 * &lbrack;내용&rbrack; 새 채널 전환 필터
 * &lbrack;내용&rbrack; 이제 모든 관련 필터에서 물리적 크기를 인식합니다.
 * &lbrack;Content&rbrack; 나무 마감을 위한 새로운 아이콘
-* &lbrack;Content&rbrack; 이제 모든 필터가 ASM(Adobe 표준 재질) 채널과 호환됩니다.
+* &lbrack;Content&rbrack; 이제 모든 필터가 Adobe Standard Material(ASM) 채널과 호환됩니다.
 * &lbrack;Content&rbrack; 필터에는 이제 &quot;환경&quot; 변형이 있을 수 있습니다.
 
 **고정:**
 
-* &lbrack;2D View&rbrack; 채널이 제거되어도 목록에 남아 있음
+* &lbrack;2D 보기&rbrack; 채널은 제거될 때 목록에 남아 있음
 * &lbrack;Application&rbrack;에서는 운영 체제 파일 탐색기에서 로드한 에셋을 복제할 수 없습니다.
-* &lbrack;응용 프로그램(&amp;r); 종료 시 충돌
-* &lbrack;Application&rbrack; 에셋 패널에서 &quot;스타터 에셋&quot;을 클릭할 때 때때로 충돌이 발생합니다
-* &lbrack;응용 프로그램&rbrack; 재료 삭제 시 충돌
+* &lbrack;종료 시 응용 프로그램 &rbrack; 충돌
+* 에셋 패널에서 &quot;스타터 에셋&quot;을 클릭할 때 가끔씩 &lbrack;Application&rbrack; 충돌
+* 재질 삭제 시 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; 환경 변수 &quot;SUBSTANCE_DISABLE_SPECIFIC_FEATURES&quot;가 &quot;0&quot; 또는 &quot;&quot;로 설정된 경우에도 여전히 활성 상태입니다.
 * &lbrack;Application&rbrack; 여러 재질이 있는 프로젝트를 저장하는 동안 멈춤
 * &lbrack;응용 프로그램&rbrack; 이미지를 가져오면 충돌이 발생할 수 있습니다.
 * &lbrack;Application&rbrack; 첫 실행 시 일부 시작 에셋이 누락됩니다.
-* &lbrack;내보내기&rbrack; 에셋을 내보내면 충돌이 발생하는 경우가 있습니다
+* &lbrack;내보내기&rbrack; 에셋을 내보내면 충돌이 발생하는 경우가 있습니다.
 * &lbrack;Layers&rbrack; 레이어 패널이 닫혀 있거나 보이지 않으면 이미지를 가져올 수 없습니다.
 * &lbrack;Layers&rbrack; 언어를 변경하면 현재 에셋이 다시 계산됩니다
 * &lbrack;Layers&rbrack; 가져온 이미지의 사용을 변경해도 사용할 필터 변형이 업데이트되지 않습니다
@@ -1403,15 +1516,15 @@ ht-degree: 0%
 **고정:**
 
 * &lbrack;Interoperability&rbrack; Bridge에서 Substance 3D Sampler으로 .sbsar 파일 열기 실패(Windows)
-* &lbrack;Layers&rbrack; 아래에서 레이어만 이동하면 충돌합니다.
+* &lbrack;Layers&rbrack; 자신보다 아래에 있는 레이어만 이동하면 충돌 상태가 됩니다.
 * 언어를 변경하면 &lbrack;UI&rbrack; 채널 설정 버튼이 사라짐
 * &lbrack;UI&rbrack; 프로젝트를 저장한 후 속성 패널의 재질 이름이 사라집니다
-* &lbrack;Assets&rbrack; &quot;모든 라이브러리&quot;를 클릭하면 충돌이 발생할 수 있습니다
+* &lbrack;Assets&rbrack;&quot;모든 충돌&quot;를 클릭하면 라이브러리가 발생할 수 있습니다.
 
 **알려진 문제:**
 
-* &lbrack;Realtime Engine 2021&rbrack; 과도한 계산으로 응용 프로그램이 충돌할 수 있음
-* &lbrack;Realtime Engine 2021&rbrack; Realtime Engine 2021이 AMD CPU와 Nvidia GPU가 모두 설치된 Windows 시스템에서 충돌합니다.
+* &lbrack;Realtime Engine 2021&rbrack; 과도한 계산으로 응용 프로그램 충돌 가능
+* &lbrack;Realtime Engine 2021&rbrack; Realtime Engine 2021은 AMD CPU와 Nvidia GPU가 모두 설치된 Windows 시스템에서 충돌을 합니다.
 * &lbrack;색상 피커&rbrack; 다른 해상도의 두 번째 모니터에서 색상 선택이 작동하지 않을 수 있습니다
 
 ### 3.1.1 Xocoatl
@@ -1433,9 +1546,9 @@ ht-degree: 0%
 **고정:**
 
 * &lbrack;Content&rbrack; 자르기 - 정사각형이 아닌 이미지를 자를 때 비율 유지
-* &lbrack;Content&rbrack; Transform - 위젯을 사용할 때 수평 변환이 반전되지 않음
+* &lbrack;변환; 컨텐트 - 위젯을 사용할 때 수평 변환이 반전되지 않음
 * &lbrack;Content&rbrack; Gravel - 모든 채널에서 사용자 정의 마스크 페인팅 수정
-* &lbrack;Content&rbrack; 바닥 타일 - 패턴 타일링 및 반복 문제 수정
+* &lbrack;Content&rbrack; Floor 타일 - 패턴 타일링 및 반복 문제 수정
 * &lbrack;Assets&rbrack; 설치되지 않은 경우 회색으로 표시 Adobe Bridge 옵션
 * &lbrack;색상 선택기&rbrack; Esc 키로 색상 선택기가 닫힘
 * &lbrack;렌더링&rbrack; 회색 음영 입력 사용 시 분산 거리 비율 수정
@@ -1444,8 +1557,8 @@ ht-degree: 0%
 
 **알려진 문제:**
 
-* &lbrack;Realtime Engine 2021&rbrack; 과도한 계산으로 응용 프로그램이 충돌할 수 있음
-* &lbrack;Realtime Engine 2021&rbrack; Realtime Engine 2021이 AMD CPU와 Nvidia GPU가 모두 설치된 Windows 시스템에서 충돌합니다.
+* &lbrack;Realtime Engine 2021&rbrack; 과도한 계산으로 응용 프로그램 충돌 가능
+* &lbrack;Realtime Engine 2021&rbrack; Realtime Engine 2021은 AMD CPU와 Nvidia GPU가 모두 설치된 Windows 시스템에서 충돌을 합니다.
 * &lbrack;색상 피커&rbrack; 다른 해상도의 두 번째 모니터에서 색상 선택이 작동하지 않을 수 있습니다
 
 ### 3.1.0 Xocoatl
@@ -1484,25 +1597,25 @@ ht-degree: 0%
 **고정:**
 
 * &lbrack;응용 프로그램&rbrack; 연결된 로컬 폴더가 중단될 수 있음
-* &lbrack;응용 프로그램(&amp;r); 종료 시 충돌
-* &lbrack;Application&rbrack; Sampler의 두 인스턴스를 실행할 때 충돌함
+* &lbrack;종료 시 응용 프로그램 &rbrack; 충돌
+* 두 개의 Sampler 인스턴스를 실행할 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Content&rbrack; 자르기 필터에 임의화 수정이 있음
 * &lbrack;Content&rbrack; 일부 Substance 재질이 업그레이드되지 않는 경우가 있습니다.
 * 새로 추가된 사용자 정의 사전 설정을 사용하여 내보낼 때 &lbrack;Export&rbrack; 충돌
 * 내보내기 팝업에서 패키지의 예상 크기가 누락됨(&lbrack; Export&rbrack;)
 * &lbrack;Export&rbrack; SBS 및 SBSAR 파일을 내보낼 때 메모리 누수 수정
 * &lbrack;컴파운드 필터&rbrack; 컴파운드 필터에는 중복 입력이 있을 수 있습니다.
-* &lbrack;복합 필터&rbrack; 필터에 충족되지 않은 참조가 있는 경우 충돌합니다.
-* &lbrack;복합 필터&rbrack; 복합 필터를 사용하여 레이어 스택의 순서를 변경하면 충돌함
+* 필터에 충족되지 않은 참조가 있는 경우 &lbrack;컴파운드 필터&rbrack; 충돌
+* 복합 필터를 사용하여 레이어 스택 순서를 변경하는 경우 &lbrack;복합 필터&rbrack; 충돌
 * &lbrack;컴파운드 필터&rbrack; 렌더링이 가끔 중단됩니다
 * &lbrack;이미지 가져오기&rbrack; 이미지 가져오기는 여러 렌더링을 트리거합니다.
-* &lbrack;레이어&rbrack; 실행 취소/다시 실행 시 충돌
-* &lbrack;Layers&rbrack; 기본 재질 추가 시 충돌
-* &lbrack;Layers&rbrack; 환경 조명으로 잘못된 이미지를 사용할 때 충돌이 발생합니다.
+* 실행 취소/다시 실행 시 &lbrack;Layers&rbrack; 충돌
+* 기본 재질 추가 시 &lbrack;Layers&rbrack; 충돌
+* 잘못된 이미지를 환경 조명으로 사용할 때 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; 여러 그래프가 있는 필터를 삽입할 때 중복 가져오기 수정
 * &lbrack;레이어&rbrack; 레이어 재정리가 작동하지 않는 경우가 있음
-* &lbrack;프로젝트&rbrack; 불완전한 프로젝트 파일을 로드할 때 충돌이 발생합니다.
-* &lbrack;프로젝트&rbrack; 손상된 프로젝트를 열 때 충돌
+* 불완전한 프로젝트 파일을 로드할 때 &lbrack;Project&rbrack; 충돌
+* 손상된 프로젝트를 열 때 &lbrack;프로젝트&rbrack; 충돌
 * &lbrack;프로젝트&rbrack; 일부 에셋이 프로젝트에서 사라질 수 있습니다.
 * &lbrack;등록 정보&rbrack; 누락된 필터 사전 설정 수정
 * &lbrack;UI&rbrack; 각도 매개 변수를 설정할 수 없습니다.
@@ -1547,20 +1660,20 @@ ht-degree: 0%
 
 **고정:**
 
-* &lbrack;2D 보기&rbrack; 브러시 도구의 첫 번째 선이 때때로 끊기는 경우가 있습니다.
-* 브러시 도구가 표시되지 않을 때 &lbrack;2D View&rbrack; 자유 리소스
-* &lbrack;2D View&rbrack; 변형 위젯에서 오른쪽 크기 조정 커서를 사용합니다.
-* 사용자가 이전에 2D 보기에서 패닝한 경우 &lbrack;2D View&rbrack; 위젯이 표시되지 않습니다.
-* &lbrack;Application&rbrack; 워크플로가 중단된 프로젝트를 열 때 충돌 발생
+* &lbrack;2D 보기&rbrack; 브러시 도구의 첫 번째 획이 때때로 깨짐
+* 브러시 도구가 표시되지 않을 때 사용 가능한 리소스 &lbrack;2D 보기&rbrack;
+* &lbrack;2D 보기&rbrack; 변환 위젯에서 올바른 크기 조정 커서를 사용합니다.
+* 사용자가 이전에 2D 보기에서 패닝한 경우 &lbrack;2D 보기&rbrack; 위젯이 표시되지 않음
+* 워크플로가 끊어진 프로젝트를 열 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; 쓸모없는 오류로 로그가 범람하는 것을 방지하기 위해 응용 프로그램 종료를 수정합니다
 * &lbrack;응용 프로그램 &rbrack; 재실행, 삭제 및 저장 키보드 단축키가 일부 운영 체제에서 작동하지 않음
 * &lbrack;응용 프로그램&rbrack; 가져오기 레이어에서 이미지 사용 변경 실행 취소/다시 실행이 중단됨
 * &lbrack;내보내기&rbrack; 내보내기 색상 내보낸 이미지에 잘못된 이름이 있습니다.
 * SBSAR 내보내기를 사용할 때 &lbrack;Export&rbrack; 환경이 8비트
 * &lbrack;내보내기&rbrack; 내보낸 이미지 파일 이름에서 추가 공백 제거
-* &lbrack;내보내기&rbrack; 사용자 정의 내보내기 사전 설정 바꾸기 또는 삭제 충돌
-* 입력 개수 불일치가 있는 경우 충돌 방지(&lbrack;Layers&rbrack;)
-* &lbrack;Layers&rbrack; 기본 재질 레이어 삽입 시 충돌
+* &lbrack;내보내기&rbrack; 사용자 정의 내보내기 사전 설정 충돌 바꾸기 또는 삭제
+* 입력 개수 불일치가 있는 경우 충돌을 사용하지 마세요(&lbrack; Layers&rbrack;)
+* 기본 재질 레이어 삽입 시 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; 필터 입력 수가 기본값으로 제한됨
 * &lbrack;Layers&rbrack; 다시 실행을 통해 혼합 유형을 Height 혼합으로 잘못 변경
 * &lbrack;레이어&rbrack; 입력 헤더 위의 놓기 영역 제거
@@ -1568,17 +1681,17 @@ ht-degree: 0%
 * &lbrack;레이어&rbrack; 모든 설정 재설정 버튼은 드롭다운 위젯 값을 재설정하지 않습니다
 * &lbrack;Layers&rbrack; 이미지 가져오기 레이어에서 이미지를 변경할 때 실행 취소/다시 실행을 하면 프로젝트가 수정된 것으로 표시되어 저장됩니다
 * &lbrack;Layers&rbrack; 사용이 혼합 레이어에 의해 중지될 수 있음
-* &lbrack;Project&rbrack; 종속성 폴더가 누락된 레거시 프로젝트를 로드할 때 충돌 발생
+* 종속성 폴더가 누락된 레거시 프로젝트를 로드할 때 &lbrack;Project&rbrack; 충돌
 * 저장 후 실행 취소/다시 실행을 사용할 때 &lbrack;프로젝트&rbrack; 충돌
 * &lbrack;프로젝트&rbrack; 환경 조명이 포함된 SBSAR 파일을 열면 재질 에셋이 만들어집니다
 * &lbrack;프로젝트&rbrack; 재료의 이름을 변경하면 축소판 생성이 트리거될 수 있습니다.
 * &lbrack;프로젝트&rbrack; 재료 이름을 바꾼 후 저장하면 프로젝트가 수정되지 않은 것으로 표시됩니다.
 * &lbrack;프로젝트&rbrack; 재료 이름 변경 후 일부 변경 사항은 저장되지 않습니다
 * &lbrack;Rendering&rbrack; 2020 실시간 엔진이 있는 환경에서 밝은 점이 보임
-* &lbrack;Rendering&rbrack; 실시간 엔진 2021을 사용하여 크기를 조정할 때 충돌
+* 실시간 엔진 2021을 사용하여 크기를 조정할 때 &lbrack;Rendering&rbrack; 충돌
 * &lbrack;렌더링&rbrack; Height 레벨 변경 시 그림자 다시 계산
 * &lbrack;Assets&rbrack; 연결된 폴더는 잘못된 파일을 추가할 때 새 에셋의 색인을 중지합니다
-* &lbrack;Assets&rbrack; 재료가 많은 로컬 폴더를 연결할 때 충돌
+* 재료가 많은 로컬 폴더를 연결할 때 &lbrack;Assets&rbrack; 충돌
 * &lbrack;UI&rbrack; 2D/3D 보기 단추 도구 설명 누락
 * &lbrack;UI&rbrack; 자산 패널의 모든 자산이 시작 시 강조 표시됨
 * 자료를 가져올 때 에셋 패널에서 &lbrack;UI&rbrack; 탐색 기록이 사라지는 경우가 있습니다.
@@ -1592,7 +1705,7 @@ ht-degree: 0%
 * &lbrack;UI&rbrack; 전체 화면 모드가 전체 화면이 아닙니다.
 * &lbrack;UI&rbrack; 도킹되지 않은 패널은 MacOS에서 응용 프로그램이 활성화되어 있지 않아도 항상 맨 위에 있습니다
 * &lbrack;UI&rbrack; 시작 화면 배너 이미지 업데이트
-* &lbrack;내용&rbrack; 타일링 필터가 주변 오클루전 채널을 처리하지 않음
+* &lbrack;내용&rbrack; 타일링 필터가 앰비언트 오클루전 채널을 처리하지 않음
 * &lbrack;Content&rbrack; 퀼트 스티치(quilt stitch) 문제(용접 어셈블리 솔기 선택 및 다이아몬드 패턴)
 * &lbrack;Content&rbrack; 엠보스 필터는 256px x 256px에서 작동합니다.
 * &lbrack;Content&rbrack; 오프셋이 0보다 클 때 Floor 타일의 타일링 문제 수정
@@ -1689,16 +1802,16 @@ ht-degree: 0%
 * &lbrack;Substance 3D Designer&rbrack; Adobe Substance 3D Designer에서 보낸 에셋이 에셋 패널의 &quot;내 에셋&quot; 섹션에 직접 도착합니다
 * &lbrack;내보내기&rbrack; Adobe Substance 3D Painter 및 Adobe Substance 3D Stager으로 에셋을 바로 보내기
 * &lbrack;내보내기&rbrack; Adobe Substance 3D Painter으로 재질 및 환경 조명 보내기
-* &lbrack;내보내기&rbrack; 환경 조명을 Adobe Substance 3D Stager으로 보내기
+* &lbrack;내보내기&rbrack; Adobe Substance 3D Stager으로 환경 조명 보내기
 * &lbrack;렌더링&rbrack; 이제 새 질감 속성이 지원되고 3D로 렌더링됨
 * &lbrack;렌더링&rbrack; 광택 지원 추가(광택 색상, 광택 불투명도 및 광택 거칠음)
-* &lbrack;렌더링&rbrack; 코팅 지지체 추가(코팅 색상, 코팅 거칠기, 일반 코팅, Specular level 코팅 및 IOR 코팅)
+* &lbrack;렌더링&rbrack; 코팅 지지체(코팅 색상, 코팅 거칠기, 코팅 정상, 코팅 반사 수준 및 코팅) 추가
 * &lbrack;렌더링&rbrack; 비등방성 지원 추가(비등방성 레벨 및 비등방성 각도)
 * &lbrack;렌더링&rbrack; Specular edge color 지원 추가
 * &lbrack;렌더링&rbrack; 채널 설정 패널에서 이러한 새 속성을 활성화합니다
 * &lbrack;Rendering&rbrack; Beta에서 새로운 실시간 엔진(2021) 렌더러 소개
 * &lbrack;Rendering&rbrack; 뷰어 설정 패널에서 두 렌더러 버전 간 전환
-* &lbrack;Rendering&rbrack; 실시간 엔진(2021) 렌더러는 투명도, 흡수 및 분산 재질 속성을 지원합니다
+* &lbrack;Rendering&rbrack; 실시간 엔진(2021) 렌더러는 반투명도, 흡수 및 산포 재질 속성을 지원합니다
 * &lbrack;Rendering&rbrack; 실시간 엔진(2021) 렌더러에는 환경 조명에서 그림자를 계산하는 새로운 방법이 도입되었습니다.
 * &lbrack;Rendering&rbrack; 실시간 엔진(2021) 렌더러는 환경 조명의 조도를 실시간으로 계산합니다
 * &lbrack;Shader Settings Panel&rbrack; 특정 재료 셰이더 매개 변수를 조정하기 위한 새로운 셰이더 설정 패널
@@ -1728,7 +1841,7 @@ ht-degree: 0%
 * &lbrack;Content&rbrack; Color Replace - 새로 지원되는 채널(광택, 코팅, 비등방성 등)에서 바꾸기
 * &lbrack;Content&rbrack; 색상 변형 - 변경할 색상을 정확하게 선택하는 수동 모드
 * &lbrack;Content&rbrack; 타일링 - 이음새 컷을 시각화하는 옵션
-* &lbrack;Content&rbrack; 타일링 - 완벽한 타일링을 위해 잘린 이음새를 페인팅하는 옵션
+* &lbrack;Content&rbrack; 타일링 - 완벽한 타일링을 위해 잘린 이음새 페인트 옵션
 * &lbrack;Content&rbrack; 일치 - 색상 및 거칠기에 맞는 재질을 추가하는 옵션
 * &lbrack;Content&rbrack; 일치 - 이제 다른 이미지의 색상과 일치하도록 이미지에서 작동합니다
 * &lbrack;내용&rbrack; 환경 조명 - 새로운 색온도 필터
@@ -1739,14 +1852,14 @@ ht-degree: 0%
 * &lbrack;내용&rbrack; 환경 조명 - 새 조명 필터(구, 선, 모양, 평면)
 * &lbrack;내용&rbrack; 환경 조명 - 새 파노라마 패치 필터
 * &lbrack;내용&rbrack; 환경 조명 - 새로운 수평선 곧게 필터
-* &lbrack;콘텐츠&rbrack; 환경 조명 - 새로운 HDR 병합 필터
+* &lbrack;내용&rbrack; 환경 조명 - 새 HDR 병합 필터
 
 **알려진 문제:**
 
 * &lbrack;Realtime Engine 2021&rbrack; 레이아웃 변경, 응용 프로그램 충돌
 * &lbrack;Realtime Engine 2021&rbrack; 대규모 계산, 응용 프로그램 충돌
 * &lbrack;Panels&rbrack; MacOS - 고정 해제된 패널이 모든 애플리케이션 앞에 있음
-* &lbrack;Widgets&rbrack; Transform 및 Position 위젯이 사라질 수 있습니다. 레이어를 숨기거나 숨김 해제하여 표시합니다.
+* &lbrack;widgets&rbrack;변환 및 위치 위젯이 사라질 수 있습니다. 레이어를 숨기거나 숨김 해제하여 표시합니다.
 * &lbrack;Export&rbrack; 환경 조명의 SBSAR 내보내기는 32비트 심도 정밀도를 손실합니다.
 * &lbrack;에셋 패널&rbrack; 폴더를 열 때 에셋 강조 표시
 * &lbrack;등록 정보 패널&rbrack; 매개 변수를 재설정해도 콤보 상자 UI가 재설정되지 않음
@@ -1771,7 +1884,7 @@ ht-degree: 0%
 * 고해상도 이미지에서 [이미지를 재료로] (AI 기반)를 사용하는 속도가 느려질 수 있습니다
 * 내용 인식 채우기 필터의 고해상도는 느립니다
 * 슬라이더에서 특정 값을 입력할 때 혼수 또는 점을 무시할 수 있습니다
-* 동일한 재질 레이어 스택의 2배 저장이 불가능
+* 동일한 재질 레이어 스택을 두 번 저장할 수 없음
 
 ### 2.3.1 (2020.3.1) 버미첼리
 
@@ -1784,7 +1897,7 @@ ht-degree: 0%
 * &lbrack;내용&rbrack; 색상 대체 - 새로운 고급 분할 옵션
 * &lbrack;Content&rbrack; Floor 타일 - 새로운 패턴 및 옵션 사용 가능
 * &lbrack;Content&rbrack; 자수 - 필터 전체 개조
-* &lbrack;Content&rbrack; 조정 - 새 금속성 매개변수 + 불투명도 안전 변형 교정
+* &lbrack;Content&rbrack; 조정 - 새로운 불투명도 안전 변환 수정
 
 **고정:**
 
@@ -1794,7 +1907,7 @@ ht-degree: 0%
 * &lbrack;UI&rbrack; 시작 화면 이미지 크레딧 업데이트
 * &lbrack;UI&rbrack; 메뉴의 보이지 않는 구분 기호 수정
 * &lbrack;UI&rbrack; 라디오 버튼이 잘릴 때 도구 설명이 표시됨
-* &lbrack;UI&rbrack; 오타: 스타터 재질
+* &lbrack;UI&rbrack; 입력: 스타터 재질
 * &lbrack;Application&rbrack; 자산 이름의 UTF-8 문자가 작동하지 않습니다.
 * &lbrack;Localization&rbrack; 중국어 로케일에 대한 이탤릭체 글꼴 스타일 비활성화
 * &lbrack;Localization&rbrack; 지역화된 문자열이 2줄로 분할됨
@@ -1802,7 +1915,7 @@ ht-degree: 0%
 * &lbrack;Localization&rbrack; 천 단위 구분 기호가 있는 형식 번호
 * &lbrack;Localization&rbrack; Localize 날짜 및 시간 표시
 * &lbrack;Localization&rbrack; Windows에서 색상 피커 지역화
-* &lbrack;Content&rbrack; Transform - 안전한 변환이 활성화되면 법선이 45°마다 올바르게 회전합니다.
+* &amp;lbrack&rbrack;콘텐츠 변환 - 안전한 변환이 활성화된 상태에서 일반 변환은 매 45°마다 올바르게 회전합니다
 * &lbrack;Content&rbrack; 표면 부조 - 퍼린 프랙탈 노이즈(고급 노이즈)의 타일링 문제 수정
 * &lbrack;Content&rbrack; Brickwall 패턴 - 16비트 Height 입력
 * &lbrack;내용&rbrack; 재질 아이콘 렌더링 - Specular 반사 문제
@@ -1814,7 +1927,7 @@ ht-degree: 0%
 * 고해상도 이미지에서 [이미지를 재료로] (AI 기반)를 사용하는 속도가 느려질 수 있습니다
 * 내용 인식 채우기 필터의 고해상도는 느립니다
 * 슬라이더에서 특정 값을 입력할 때 혼수 또는 점을 무시할 수 있습니다
-* 동일한 재질 레이어 스택의 2배 저장이 불가능
+* 동일한 재질 레이어 스택을 두 번 저장할 수 없음
 
 ### 2.3.0 (2020.3.0) 버미첼리
 
@@ -1832,7 +1945,7 @@ ht-degree: 0%
 * &lbrack;Thumbnails&rbrack; 환경 설정에서 축소판 품질 변경
 * &lbrack;엔진&rbrack;이(가) Substance 엔진 버전 8로 업데이트됨
 * &lbrack;Localization&rbrack; 중국어 현지화
-* &lbrack;UI&rbrack; 시험적 별색 선택기
+* &lbrack;UI&rbrack; 시험적 스팟 색상 피커
 * &lbrack;Content&rbrack; 새 환경 맵 - Studio 06
 * &lbrack;Content&rbrack; Atlas Generator 필터 추가
 * &lbrack;내용&rbrack; Atlas Splitter 필터 추가
@@ -1844,17 +1957,17 @@ ht-degree: 0%
 * &lbrack;내용(&amp;r); 반전 추가 필터
 * &lbrack;내용&rbrack; 색상화 필터 추가
 * &lbrack;내용&rbrack; 대체 색상 필터 추가
-* &lbrack;Content&rbrack; Transform - 특정 채널에서 변형을 비활성화할 수 있는 가능성을 추가합니다
-* &lbrack;Content&rbrack; 변환 - 안전 변환이 활성화되면 회전 추가
+* &lbrack;rbrack;채널 변환 - 특정 채널에서 변환을 비활성화할 수 있는 가능성을 추가합니다
+* &amp;lbrack&rbrack;콘텐츠: 변환 - 안전한 변환이 활성화될 때 회전을 추가합니다.
 * &lbrack;Content&rbrack; 색상 변형 - 색상을 배포하는 방법을 선택하기 위한 분할 옵션 추가
 
 **고정:**
 
 * &lbrack;Layers&rbrack; 여러 실행 취소/다시 실행 작업을 수행할 때 UI를 올바르게 업데이트
 * &lbrack;Layers&rbrack; 여러 실행 취소/다시 실행 작업을 수행할 때 충돌 방지
-* &lbrack;Layers&rbrack; Image to Material(AI Powered)을 로그와 함께 사용할 때 충돌 발생: 잘못된 장치 서수
+* &lbrack;Layers&rbrack; 로그와 함께 Image to Material(AI Powered)을 사용할 때 충돌: 잘못된 장치 서수
 * &lbrack;Filters&rbrack; NVIDIA 그래픽 카드 탐지 개선 NVidia 특정 기능
-* 애플리케이션을 닫을 때 &lbrack;Application&rbrack;가 충돌함
+* 애플리케이션을 닫을 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; MacOS에서 VRAM 양 감지 수정
 * &lbrack;내보내기&rbrack; 일부 내보내기 사전 설정이 누락되는 경우가 있습니다
 * &lbrack;Content&rbrack; 오일 페인트 효과 - 높은 변위 진폭으로 Height 범위 수정
@@ -1867,7 +1980,7 @@ ht-degree: 0%
 * 고해상도 이미지에서 [이미지를 재료로] (AI 기반)를 사용하는 속도가 느려질 수 있습니다
 * 내용 인식 채우기 필터의 고해상도는 느립니다
 * 슬라이더에서 특정 값을 입력할 때 혼수 또는 점을 무시할 수 있습니다
-* 동일한 재질 레이어 스택의 2배 저장이 불가능
+* 동일한 재질 레이어 스택을 두 번 저장할 수 없음
 
 ### 2.2.1 (2020.2.1) 우동
 
@@ -1889,20 +2002,20 @@ ht-degree: 0%
 * 이미지를 가져올 때 때때로 &lbrack;Layers&rbrack; 빈 출력이 생성됩니다
 * &lbrack;2D 보기&rbrack; 그리기 모드 활성 블록 팬 및 확대/축소를 사용하여 다른 레이어로 전환
 * &lbrack;Content&rbrack; Snow - 노멀 맵의 8비트 문제
-* &lbrack;Content&rbrack; 포장 패턴 - 일반 맵에서 8비트 문제
-* &lbrack;Content&rbrack; 이퀄라이저 - 일반 맵에서 8비트 문제
-* &lbrack;Content&rbrack; 자갈 생성기 - 일반 맵에서 8비트 문제
-* &lbrack;Content&rbrack; 바닥 타일 - 불투명도 및 Specular level 처리
-* &lbrack;내용&rbrack; 블렌더 사이클에서 내보내기 사전 설정 종료 - 표준 맵 반전
+* &lbrack;Content&rbrack; 포장 패턴 - 노멀 맵의 8비트 문제
+* &lbrack;Content&rbrack; 이퀄라이저 - 노멀 맵의 8비트 문제
+* &lbrack;Content&rbrack; 자갈 생성기 - 노멀 맵의 8비트 문제
+* &lbrack;Content&rbrack; Floor 타일 - 불투명도 및 Specular level 처리
+* &lbrack;내용&rbrack; 블렌더 사이클에서 내보내기 사전 설정 - 반전 노멀 맵
 * &lbrack;Content&rbrack; Image to Material(AI 작동)로 거대한 이미지의 문제를 수정하십시오.
-* &lbrack;Application&rbrack; 데이터베이스 오류에서 &quot;백업 및 다시 시작&quot;을 선택할 때 충돌 발생
-* &lbrack;Application&rbrack; 동일한 자산을 빠르게 클릭하면 충돌이 발생합니다.
-* &lbrack;Application&rbrack; 종료 시 드문 충돌 발생
-* 시작 화면에 파일을 놓을 때 &lbrack;Application&rbrack;이 충돌합니다.
-* &lbrack;응용 프로그램&rbrack; 손상된 환경 파일이 로드되면 충돌이 발생합니다.
-* &lbrack;Application&rbrack; 렌더링된 에셋을 빠르게 전환할 때 드물게 충돌이 발생합니다.
+* 데이터베이스 오류에서 &quot;백업 및 다시 시작&quot;을 선택할 때 &lbrack;Application&rbrack; 충돌
+* 동일한 에셋을 빠르게 클릭하면 &lbrack;Application&rbrack; 충돌이 표시됩니다.
+* &lbrack;Application&rbrack; 종료 시 희귀 충돌
+* 시작 화면에 파일을 놓을 때 &lbrack;Application&rbrack; 충돌
+* 손상된 환경 파일이 로드될 때 &lbrack;Application&rbrack; 충돌
+* 렌더링된 에셋을 빠르게 전환할 때 &lbrack;Application&rbrack; 드문 충돌
 * &lbrack;Application&rbrack; 에셋을 계산하는 동안 종료할 때 멈춤
-* &lbrack;Application&rbrack; macos에서 시작할 때 드문 충돌 발생
+* &lbrack;Application&rbrack; macos에서 시작할 때 드문 충돌
 * 시작 후 바로 애플리케이션을 닫을 때 &lbrack;Application&rbrack; 교착 상태
 * &lbrack;렌더링&rbrack; 3D 보기가 가끔 깜박임
 * &lbrack;UI&rbrack; 색상 피커 및 임의 시드 위젯이 나머지 이동에 정렬되지 않음
@@ -1912,10 +2025,10 @@ ht-degree: 0%
 **알려진 문제:**
 
 * 고해상도 이미지에서 [이미지를 재료로] (AI 기반)를 사용하는 속도가 느려질 수 있습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * 내용 인식 채우기 필터의 고해상도는 느립니다
 * 슬라이더에서 특정 값을 입력할 때 혼수 또는 점을 무시할 수 있습니다
-* 동일한 재질 레이어 스택의 2배 저장이 불가능
+* 동일한 재질 레이어 스택을 두 번 저장할 수 없음
 
 ### 2.2.0 (2020.2.0) 우동
 
@@ -1930,15 +2043,15 @@ ht-degree: 0%
 * &lbrack;이미지 가져오기&rbrack; 재료 생성 템플릿에 추가 이미지를 드래그하여 놓을 수 있습니다.
 * &lbrack;이미지 가져오기&rbrack; 재료 생성 템플릿에서 이미지를 제거할 수 있음
 * &lbrack;이미지 가져오기&rbrack; 파일 이름에 따라 자동으로 가져온 비트맵에 채널 할당
-* &lbrack;이미지 가져오기&rbrack; 표준 맵을 반전할 수 있음
+* &lbrack;이미지 가져오기&rbrack; 노멀 맵 반전 가능
 * &lbrack;2D 보기&rbrack; 페인팅 모드 소개
-* &lbrack;2D View&rbrack; 페인팅 타일
+* &lbrack;2D 보기&rbrack; 페인팅 타일
 * &lbrack;2D 보기&rbrack; 브러시 색상의 회색조 값 설정
-* &lbrack;2D 보기&rbrack; 페인팅 중 팬 및 확대/축소
+* &lbrack;페인팅 중 2D 보기&rbrack; 팬 및 확대/축소
 * 브러시 회색 음영 값을 반전하는 &lbrack;2D 보기&rbrack; X 단축키
-* 브러시 크기를 변경하기 위한 &lbrack;2D 보기&rbrack; &lbrack; 및 &rbrack; 단축키
-* &lbrack;2D 보기&rbrack; Ctrl(또는 Cmd) + 마우스 휠 브러시 크기 변경
-* &lbrack;2D View&rbrack; 이제 복제 패치를 사용할 때 소스 위치를 수정할 수 있습니다.
+* 브러시 크기를 변경하는 &lbrack;2D 보기&rbrack; &lbrack; 및 &rbrack; 단축키
+* &lbrack;2D 보기&rbrack; Ctrl(또는 Cmd) + 마우스 휠을 사용하여 브러시 크기 변경
+* &lbrack;2D 보기&rbrack; 이제 복제 패치를 사용할 때 소스 위치를 수정할 수 있습니다.
 * &lbrack;레이어&rbrack; Shift+드래그하여 자동 산란 아틀라스에 놓기
 * &lbrack;Layers&rbrack; Alt + 드래그 앤 드롭 기능이 데칼로 재질을 삽입합니다.
 * &lbrack;레이어&rbrack; Substance Designer에서 쉽게 매트릭스 변환 노출
@@ -1967,7 +2080,7 @@ ht-degree: 0%
 * &lbrack;내용&rbrack; 새 이끼 필터
 * &lbrack;내용&rbrack; 새 균열 필터
 * &lbrack;내용&rbrack; 새 PBR 유효성 검사 필터
-* &lbrack;Content&rbrack; 새로운 바닥 타일 필터
+* &lbrack;내용&rbrack; 새 Floor 타일 필터
 * &lbrack;내용&rbrack; 새 퀼트 스티치 필터
 * &lbrack;Content&rbrack; Atlas Scatter - 페인팅 옵션을 활성화하려면 사용자 정의 마스크 입력 추가
 * &lbrack;Content&rbrack; Dirt - 페인팅 옵션을 활성화하려면 사용자 정의 마스크 입력 추가
@@ -1978,18 +2091,18 @@ ht-degree: 0%
 **고정:**
 
 * &lbrack;Layers&rbrack; 가져온 이미지가 너무 많이 로드됩니다.
-* &lbrack;Layers&rbrack; 스택 맨 아래에 복제 패치를 생성할 때 충돌합니다.
+* 스택 아래쪽에 복제 패치를 만들 때 &lbrack;Layers&rbrack; 충돌
 * &lbrack;Layers&rbrack; 스택 아래쪽에 재질을 추가하면 불안정해집니다
 * 이미지 가져오기 후 필터링이 제대로 작동하지 않는 &lbrack;Layers&rbrack;
 * 사용자 정의 필터를 사용하여 프로젝트 간에 워크플로우를 전환할 때 &lbrack;Layers&rbrack; workflow_type 값이 업데이트되지 않음
 * &lbrack;Layers&rbrack; 선택된 레이어가 없을 때 &quot;레이어 제거&quot; 버튼 비활성화
-* 복제 패치가 포함된 에셋을 로드할 때 &lbrack;Layers&rbrack;가 충돌함
-* &lbrack;Layers&rbrack; Normal to Height 필터가 MacOS에서 충돌함
-* &lbrack;Application&rbrack; 환경 맵을 앞뒤로 로드할 때 충돌 발생
+* 복제 패치가 포함된 에셋을 로드할 때 &lbrack;Layers&rbrack; 충돌
+* MacOS에서 &lbrack;Layers&rbrack; Height에 표준 필터 충돌
+* 환경 맵을 앞뒤로 로드할 때 &lbrack;Application&rbrack; 충돌
 * 일부 그래픽 태블릿 드라이버 설치 시 &lbrack;Application&rbrack; 성능 문제 발생
 * &lbrack;Application&rbrack; EXR 32비트 파일 가져오기가 검정색임
-* 에셋을 로드 및 언로드할 때 &lbrack;Application&rbrack;이 충돌합니다.
-* &lbrack;응용 프로그램&rbrack; 탐색에서 작성으로 전환할 때 충돌이 발생합니다.
+* 에셋 로드 및 언로드 시 &lbrack;Application&rbrack; 충돌
+* 탐색에서 생성으로 전환할 때 &lbrack;Application&rbrack; 충돌
 * 재질 저장 시 &lbrack;Application&rbrack; 대상 컬렉션이 현재 프로젝트에서 가져온 것이 아님
 * &lbrack;응용 프로그램&rbrack; 백업 수정 및 다시 시작
 * &lbrack;이미지 가져오기&rbrack; 회색 음영 이미지를 올바르게 가져오기
@@ -2092,21 +2205,21 @@ ht-degree: 0%
 * &lbrack;시작 화면&rbrack; 새 시작 배너
 * &lbrack;프로젝트&rbrack; 실행 시 마지막 프로젝트 열기
 * &lbrack;UI&rbrack; 새 콤보 상자 스타일
-* &lbrack;2D view&rbrack; 2d 뷰에 포커스를 맞추는 단축키
+* &lbrack;2D 보기&rbrack; 2d 보기에 집중할 단축키
 * &lbrack;Filters&rbrack; Substance 그래프의 alchemist::parameterVisibility 태그에 대한 지원이 추가되었습니다.
 * &lbrack;Filters&rbrack;에는 워크플로우에 따라 매개 변수 가시성을 관리하기 위한 전역 조정이 있습니다.
 * &lbrack;Resources&rbrack; 구성 파일로 리소스 및 링크된 폴더를 설정하는 새로운 명령줄 옵션
 * &lbrack;버전 검사기&rbrack; 버전 검사 구성
 * &lbrack;Content&rbrack; 새로운 스타터 재질
 * &lbrack;Content&rbrack; Bitmap to Material - 금속 채널을 정의할 가능성을 추가합니다(균일, 사용자 정의 이미지 가져오기, 색상 선택)
-* &lbrack;Content&rbrack; 조정 - PBR Specular/광택 워크플로우 지원 추가
+* &lbrack;Content&rbrack; 조정 - PBR Specular/광택도 워크플로우 지원 추가
 * &lbrack;Content&rbrack; Atlas Scatter - 새 매개 변수
 
 **고정:**
 
-* &lbrack;프로젝트&rbrack; 동일한 프로젝트를 두 번 가져올 때 충돌함
-* &lbrack;Project&rbrack; 프로젝트를 여러 번 가져오고 열 때 충돌하는 문제 수정
-* 명명되지 않은 재질을 로드할 때 &lbrack;Application&rbrack;이 충돌합니다.
+* 동일한 프로젝트를 두 번 가져올 때 &lbrack;프로젝트&rbrack; 충돌
+* &lbrack;Project&rbrack; 프로젝트를 여러 번 가져오고 열 때 발생하는 충돌 수정
+* 명명되지 않은 재질을 로드할 때 &lbrack;Application&rbrack; 충돌
 * &lbrack;Application&rbrack; 파일을 다시 가져올 때 누락된 파일 인식
 * &lbrack;응용 프로그램 &rbrack; 종료 시 임의 충돌 수정
 * &lbrack;Application&rbrack; Create에서 재료를 언로드할 때 드물게 발생하는 충돌 수정
@@ -2174,7 +2287,7 @@ ht-degree: 0%
 **추가됨:**
 
 * &lbrack;워크플로&rbrack; 다중 워크플로 지원
-* &lbrack;Workflow&rbrack; PBR Specular 광택 워크플로우 지원
+* &lbrack;Workflow&rbrack; PBR Specular 광택도 워크플로우 지원
 * &lbrack;워크플로우&rbrack; 새 채널 설정 패널
 * 프로젝트 생성 시 &lbrack;Workflow&rbrack; Workflow 선택
 * &lbrack;채널 설정&rbrack; 특정 채널 계산 활성화/비활성화
@@ -2187,7 +2300,7 @@ ht-degree: 0%
 * &lbrack;Layers&rbrack; 알림을 통해 오래된 레이어의 최신 버전으로 업데이트할 수 있습니다.
 * 프로젝트 생성 시 &lbrack;프로젝트&rbrack; 새 메타데이터 필드
 * &lbrack;Inspire&rbrack; 생성된 변형은 프로젝트에 따라 다릅니다.
-* &lbrack;2D View&rbrack; 레이어 입력, 레이어 출력 및 재질 출력 간 전환
+* &lbrack;2D 보기&rbrack; 레이어 입력, 레이어 출력 및 재질 출력 간 전환
 * &lbrack;시작 화면&rbrack; 가져오기 프로젝트(.alch) 추가 옵션
 * &lbrack;환경 설정&rbrack; 캐시 위치 및 분석 개인정보 설정을 지정하는 새 환경 설정 창
 * &lbrack;UI&rbrack; 새 UI 단추
@@ -2262,16 +2375,16 @@ ht-degree: 0%
 * 불투명도 혼합 모드에서는 상단 재질의 &lbrack;Content&rbrack; Height이 유지됩니다
 * &lbrack;Content&rbrack; 천공 필터에서 사용자 정의 마스크, 사용자 정의 패턴 또는 비율 맵을 추가할 수 있음
 * &lbrack;Content&rbrack; Height 변조 필터는 Height 및 노멀 맵을 16비트로 강제 적용합니다.
-* &lbrack;Content&rbrack; 조정 필터는 Height 및 표준 맵을 16비트로 강제 적용합니다.
+* &lbrack;Content&rbrack; 조정 필터는 Height 및 노멀 맵을 16비트로 강제
 
 **알려진 문제:**
 
 * 많은 리소스를 가져오면 Substance Alchemist 속도가 느려질 수 있습니다
 * 내용 인식 채우기 필터의 고해상도는 느립니다
 * 하나의 재질에 여러 개의 흐림 효과를 사용하는 것은 권장되지 않습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * 슬라이더에서 특정 값을 입력할 때 혼수 또는 점을 무시할 수 있습니다
-* Height에 표준 필터가 MacOS에서 충돌할 수 있음
+* Height에 대한 일반 필터는 MacOS에서 충돌 가능
 
 ### 1.1.1 (2019.1.1) 참깨
 
@@ -2279,21 +2392,21 @@ ht-degree: 0%
 
 **추가됨:**
 
-* &lbrack;Blend&rbrack; 새로운 불투명도 혼합 모드
+* &lbrack;혼합&rbrack; 새 불투명도 혼합 모드
 * &lbrack;엔진&rbrack; 새 Substance 엔진 버전
 
 **고정:**
 
 * &lbrack;Layers&rbrack; 아직 계산 중인 레이어를 삭제하는 동안 충돌 수정
 * &lbrack;Layers&rbrack; 맨 아래 레이어를 제거하는 동안 충돌 수정
-* &lbrack;Layers&rbrack; 재료 이름에 특수 문자가 포함된 경우 충돌 수정
+* 재질 이름에 특수 문자가 포함된 상태에서 &lbrack;Layers&rbrack; 충돌 수정
 * &lbrack;Layers&rbrack; 위젯을 사용하는 모든 필터의 계산 중지
 * &lbrack;레이어&rbrack; 복제 패치 및 내용 인식 채우기 필터를 사용하는 동안 충돌 방지
 * &lbrack;Layers&rbrack; 튄 입력 슬롯에 필터를 드래그하여 드롭하는 동안 충돌 수정
 * &lbrack;Resources&rbrack; 로컬 폴더를 연결하거나 Substance Alchemist에서 리소스를 가져오는 동안 충돌 수정
 * &lbrack;Collection&rbrack; 재료 간 빠르게 전환하는 동안 충돌 수정
 * &lbrack;UI&rbrack; 값이 null이거나 뷰포트의 타일링, 변위 슬라이더에서 유효하지 않은 동안 충돌 수정
-* &lbrack;Inspire&rbrack; Inspire 탭에 액세스하는 동안 발생하는 충돌 수정
+* &lbrack;Inspire&rbrack; Inspire 탭에 액세스하는 동안 충돌 수정
 * &lbrack;Inspire&rbrack; 방금 저장된 레이어 스택 재질에 영감을 주는 충돌 수정
 * &lbrack;성능&rbrack; 대용량 Substance 재질 및 필터(타일링) 계산 속도 향상
 * &lbrack;도움말&rbrack; 내보내기 로그 파일 수정
@@ -2310,9 +2423,9 @@ ht-degree: 0%
 **알려진 문제:**
 
 * 하나의 재질에 여러 개의 흐림 효과를 사용하는 것은 권장되지 않습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * 슬라이더에서 특정 값을 입력할 때 혼수 또는 점을 무시할 수 있습니다
-* Height에 표준 필터가 MacOS에서 충돌할 수 있음
+* Height에 대한 일반 필터는 MacOS에서 충돌 가능
 
 ### 1.1.0 (2019.1.0) 참깨
 
@@ -2513,7 +2626,7 @@ ht-degree: 0%
 **알려진 문제:**
 
 * 하나의 재질에 여러 개의 흐림 효과를 사용하는 것은 권장되지 않습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * Delighter 단계의 빠른 가시성 전환은 권장하지 않습니다
 * 사용자 정의 환경 가져오기가 검은색으로 바뀔 수 있음
 * 이미지 가져오기 레이어의 [속성] 패널에 TIF 이미지가 표시되지 않습니다
@@ -2538,25 +2651,25 @@ ht-degree: 0%
 * &lbrack;Content&rbrack; New Stone 일반 재료
 * &lbrack;Content&rbrack; 엠보싱 필터 업데이트
 * &lbrack;Content&rbrack; 자수 필터 업데이트
-* &lbrack;내용&rbrack; 페인트 필터 업데이트
+* &lbrack;콘텐츠&rbrack; 페인트 필터 업데이트
 * &lbrack;Content&rbrack; Delighter 필터 업데이트
 
 **고정:**
 
-* &lbrack;Content&rbrack; 물 필터가 Specular/광택 작업 과정에서 작동함
+* &lbrack;Content&rbrack; 물 필터가 Specular/광택도 워크플로우에서 작동함
 * 활성화 팝업에서 회색 음영 라디오 버튼 수정
 * 코마 문자가 포함된 파일 허용
 * 팝업 창에서 작은 글꼴 문제 해결
 * 일부 NVIDIA 카드의 FXAA 매개 변수와 충돌하여 발생하는 투명도 UI 문제 해결
 * 슬라이더에 값을 입력한 후 필드의 초점을 제거합니다.
-* 충돌의 감소를 위해 신호기에 최소 VRAM 용량을 할당합니다.
+* 충돌을 줄이기 위해 발신자에게 최소 VRAM 양을 할당합니다
 * 애플리케이션 창 크기 조정 시 창 고정 문제 해결
-* 평가되는 동안 레이어 스택을 삭제할 때의 충돌 문제를 해결했습니다.
+* 평가되는 동안 레이어 스택이 삭제되었을 때의 충돌을 수정했습니다.
 
 **알려진 문제:**
 
 * 하나의 재질에 여러 개의 흐림 효과를 사용하는 것은 권장되지 않습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * Delighter 단계의 빠른 가시성 전환은 권장하지 않습니다
 * 사용자 정의 환경 가져오기가 검은색으로 바뀔 수 있음
 * 이미지 가져오기 레이어의 [속성] 패널에 TIF 이미지가 표시되지 않습니다
@@ -2568,15 +2681,15 @@ ht-degree: 0%
 
 **고정:**
 
-* &lbrack;Stack&rbrack; 스플래터 레이어를 제거할 때 충돌이 발생합니다.
-* 응용 프로그램 충돌 시 &lbrack;Data&rbrack; 자산 데이터베이스가 손상됨
+* 스플래터 레이어를 제거할 때 &lbrack;Stack&rbrack; 충돌
+* 응용 프로그램 충돌 시 &lbrack;Data&rbrack; Asset 데이터베이스가 손상됨
 * 자산 데이터베이스가 손상된 경우 &lbrack;Data&rbrack; Substance Alchemist을 시작할 수 없습니다.
 * Substance 재질을 가져올 때 임의 충돌
 
 **알려진 문제:**
 
 * 하나의 재질에 여러 개의 흐림 효과를 사용하는 것은 권장되지 않습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * Delighter 단계의 빠른 가시성 전환은 성능에 영향을 줍니다.
 * 사용자 정의 환경 가져오기가 검은색으로 바뀔 수 있음
 * 이미지 가져오기 레이어의 [속성] 패널에 TIF 이미지가 표시되지 않습니다
@@ -2590,7 +2703,7 @@ ht-degree: 0%
 **추가됨:**
 
 * 리소스 패널에서 재질 이름으로 검색
-* 브러시 크기 시각화가 적용된 &lbrack;UI&rbrack; 복제 도구의 새로운 UI
+* 브러시 크기 시각화가 포함된 &lbrack;UI&rbrack; 복제 도구 새 UI
 * &lbrack;UI&rbrack; 숨겨진 단계 선택 및 삭제
 * &lbrack;UI&rbrack; 새 텍스트 필드 UI
 * &lbrack;도움말&rbrack; Substance Source, Substance share 및 Substance 아카데미 웹 사이트 액세스
@@ -2819,7 +2932,7 @@ ht-degree: 0%
 
 * 이전 버전으로 만든 재질은 새 버전에서 사용할 수 없습니다.
 * 하나의 재질에 여러 개의 흐림 효과를 사용하는 것은 권장되지 않습니다
-* 구형 NVIDIA 드라이버에서 Delighter 충돌(400.x 미만)
+* 구형 NVIDIA 드라이버로 충돌을 더 밝게 만들기(400.x 미만)
 * Delighter 단계의 빠른 가시성 전환은 성능에 영향을 줍니다.
 
 ### 0.1.1 베타 잼
