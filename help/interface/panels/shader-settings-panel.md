@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/panels/shader-settings-panel.html"
+helpx_url: "https://helpx.adobe.com/kr/substance-3d-sampler/interface/panels/shader-settings-panel.html"
 breadcrumb-title: ""
 description: Substance 3D Sampler의 [셰이더 설정] 패널을 사용하여 재질 셰이더 속성 및 렌더링 옵션을 구성하는 방법을 알아봅니다.
 helpx_creative_field: ""
