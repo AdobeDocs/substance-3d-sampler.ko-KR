@@ -3,7 +3,7 @@ user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
 flush-attempt: please work?
-source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
+source-git-commit: 35da2f5756b0bb2ec01fb744ec328a15e12f19e1
 workflow-type: tm+mt
 source-wordcount: '623'
 ht-degree: 14%
@@ -114,7 +114,7 @@ ht-degree: 14%
     + [채널 생성](/help/filters/tools/channels-generation.md)
     + [채널 전환](/help/filters/tools/channel-switch.md)
     + [복제 스탬프](/help/filters/tools/clone-stamp.md)
-    + {hide-from-toc}[내용 인식 채우기](/help/filters/tools/content-aware-fill.md)
+    + [내용 인식 채우기](/help/filters/tools/content-aware-fill.md)
     + [자르기 도구](/help/filters/tools/crop-tool.md)
     + [딜라이트 - AI 기반](/help/filters/tools/delight-ai-powered.md)
     + [AO로 Height](/help/filters/tools/height-to-ao.md)
@@ -128,7 +128,7 @@ ht-degree: 14%
     + [원근감](/help/filters/tools/perspective-correction.md)
     + [타일링](/help/filters/tools/tiling.md)
     + [변환](/help/filters/tools/transform.md)
-    + {hide-from-toc}[페인트 뒤틀기](/help/filters/tools/paint-warp.md)
+    + [페인트 뒤틀기](/help/filters/tools/paint-warp.md)
     + [뒤틀기](/help/filters/tools/warp.md)
     + [뒤틀기](/help/filters/tools/warp-transform.md)
     + [확장](/help/filters/tools/upscale.md)
