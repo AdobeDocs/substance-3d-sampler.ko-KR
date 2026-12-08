@@ -1,8 +1,7 @@
 ---
 description: Substance 3D Sampler에서 성능 모드를 사용하여 성능을 향상시키거나 최소 시스템 요구 사항 미만의 컴퓨터에서 Sampler을 실행하는 방법을 알아봅니다.
 title: 성능 모드
-hold: true
-source-git-commit: ce1229a1dfc9f6c8871c524b54a0641bdde19ee7
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '326'
 ht-degree: 1%

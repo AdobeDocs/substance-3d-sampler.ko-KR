@@ -1,8 +1,8 @@
 ---
 title: 하위 사양 모드
 description: 하드웨어가 최소 시스템 요구 사항을 충족하지 않을 때 Sampler에서 지원하는 저사양 모드에 대해 알아보십시오.
-hold: true
-source-git-commit: 59761aab02bff266047813f1714e3f53ddcb805c
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '222'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ![](../assets/low-spec-mode-export-message.png)
 
-*이 메시지는&#x200B;**낮은 사양 모드**&#x200B;에서 추가 정보를 제공하는 동안&#x200B;**내보내기 창**&#x200B;에 나타납니다.*
+*이 메시지는&#x200B;**낮은 사양 모드**에서 추가 정보를 제공하는 동안&#x200B;**내보내기 창**에 나타납니다.*
 
 ## 낮은 사양 모드가 활성화되었는지 확인하는 방법은 무엇입니까?
 

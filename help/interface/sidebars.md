@@ -1,12 +1,12 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-sampler/interface/sidebars.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/sidebars.html"
 description: Substance 3D Sampler의 인터페이스에서 도구, 패널 및 애플리케이션 기능을 탐색하기 위한 왼쪽 및 오른쪽 사이드바에 대해 알아봅니다.
 title: 사이드바
-hold: true
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '358'
-ht-degree: 3%
+ht-degree: 4%
 ---
 
 # 사이드바
@@ -62,6 +62,6 @@ Sampler에는 두 개의 사이드바, 즉 **왼쪽 사이드바**&#x200B;와 **
   <tr style="border: 0;">
     <td style="border: 0;" valign="top"><ul><li><a href="../filters/adjustments/equalize.md">균일화</a><ul><li><a href="../filters/adjustments/fold-remover.md">주름 제거 도구</a></li></ul></li><li><a href="../filters/tools/crop-tool.md">자르기 도구</a><ul><li><a href="../filters/tools/perspective-correction.md">원근감 수정</a></li></ul></li><li><a href="../filters/tools/tiling.md">타일링</a><ul><li><a href="../filters/tools/auto-tiling.md">자동 타일링</a></li><li><a href="../filters/tools/make-it-tile.md">타일 효과 적용</a></li></ul></li><li><a href="../filters/tools/transform.md">변환</a><ul><li><a href="../filters/tools/warp.md">뒤틀기</a></li><li><a href="../filters/tools/warp-transform.md">뒤틀기</a></li><li><a href="../filters/tools/perspective-correction.md">원근감</a></li><li><a href="../filters/tools/paint-warp.md">페인트 뒤틀기</a></li></ul></li><li><a href="../filters/tools/clone-stamp.md">복제 스탬프</a><ul><li><a href="../filters/tools/content-aware-fill.md">내용 인식 채우기</a></li></ul></li></ul></td>
     <td style="border: 0;" valign="top"><ul><li><a href="../filters/adjustments/color-variation.md">색상 변형</a><ul><li><a href="../filters/adjustments/colorize.md">색상화</a></li><li><a href="../filters/adjustments/color-replace.md">색상 대체</a></li><li><a href="../filters/hdri-tools/color-temperature-adjustment.md">Color Temperature Adjustment</a></li></ul></li><li><a href="../filters/adjustments/fill.md">채우기</a><ul><li><a href="../filters/tools/channel-switch.md">채널 전환</a></li><li><a href="../filters/adjustments/invert.md">반전</a></li><li><a href="../filters/tools/height-to-ao.md">AO로 Height</a></li></ul></li><li><a href="../filters/wear-and-finish/varnish.md">외투와 니스</a><ul><li><a href="../filters/generators/embossing.md">엠보싱</a></li><li><a href="../filters/generators/perforate.md">구멍</a></li><li><a href="../filters/wear-and-finish/wood-finish.md">나무 마감재</a></li><li><a href="../filters/wear-and-finish/metal-finish.md">금속 마감</a></li></ul></li></ul></td>
-    <td style="border: 0;" valign="top"><ul><li><a href="../filters/generators/embroidery.md">자수</a><ul><li><a href="../filters/generators/cloth-weave.md">헝겊 위브</a></li><li><a href="../filters/generators/quilt-stitch.md">퀼트 스티치</a></li></ul></li><li><a href="../filters/wear-and-finish/dirt.md">흙</a><ul><li><a href="../filters/wear-and-finish/dust.md">Dust</a></li><li><a href="../filters/wear-and-finish/cracks.md">균열</a></li><li><a href="../filters/wear-and-finish/erode.md">에로드</a></li><li><a href="../filters/wear-and-finish/snow.md">눈</a></li><li><a href="../filters/wear-and-finish/water.md">물</a></li></ul></li><li><a href="../filters/tools/atlas-creator.md">Atlas Creator</a><ul><li><a href="../filters/tools/atlas-splitter.md">Atlas Splitter</a></li><li><a href="../filters/generators/atlas-scatter.md">Atlas Scatter</a></li></ul></li></ul></td>
+    <td style="border: 0;" valign="top"><ul><li><a href="../filters/generators/embroidery.md">자수</a><ul><li><a href="../filters/generators/cloth-weave.md">헝겊 위브</a></li><li><a href="../filters/generators/quilt-stitch.md">퀼트 스티치</a></li></ul></li><li><a href="../filters/wear-and-finish/dirt.md">흙</a><ul><li><a href="../filters/wear-and-finish/dust.md">Dust</a></li><li><a href="../filters/wear-and-finish/cracks.md">균열</a></li><li><a href="../filters/wear-and-finish/erode.md">풍화</a></li><li><a href="../filters/wear-and-finish/snow.md">눈</a></li><li><a href="../filters/wear-and-finish/water.md">물</a></li></ul></li><li><a href="../filters/tools/atlas-creator.md">Atlas Creator</a><ul><li><a href="../filters/tools/atlas-splitter.md">Atlas Splitter</a></li><li><a href="../filters/generators/atlas-scatter.md">Atlas Scatter</a></li></ul></li></ul></td>
   </tr>
 </table>
