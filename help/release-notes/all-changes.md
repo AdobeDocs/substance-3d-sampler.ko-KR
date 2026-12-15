@@ -6,9 +6,9 @@ helpx_description: Sampler > Release Notes > All Changes
 title: 모든 변경 내용
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
+source-git-commit: 5d4bac88a555a8d46d2480d1d835e116c28645f4
 workflow-type: tm+mt
-source-wordcount: '26210'
+source-wordcount: '26232'
 ht-degree: 0%
 ---
 
@@ -17,6 +17,15 @@ ht-degree: 0%
 이 페이지에서는 Substance 3D Sampler에 발생한 모든 변경 사항을 새로운 기능에서 버그 수정에 이르기까지 다시 그룹화합니다.
 
 ## 버전 6
+
+## V6.1.1 릴리스 노트
+
+*(릴리스: 2026년 12월 15일)*
+
+**고정:**
+
+* &lbrack;3D 보기&rbrack; 내장 메시 수정
+* &lbrack;응용 프로그램 &rbrack; 수정 sbsar 내보내기
 
 ## V6.1 릴리스 노트
 

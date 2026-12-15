@@ -2,9 +2,9 @@
 description: Substance 3D Sampler 버전 6.1의 릴리스 노트를 통해 새로운 기능, 개선 사항 및 워크플로우 개선 사항에 대해 알아보십시오.
 title: 버전 6.1
 hold: false
-source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
+source-git-commit: 5d4bac88a555a8d46d2480d1d835e116c28645f4
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1424'
 ht-degree: 0%
 ---
 
@@ -34,11 +34,20 @@ Sampler에서 더 빠르고 반응형 경험을 얻으십시오. 새로운 **성
 
 ![](../assets/v6.1/6_1-Checked.png)
 
+## V6.1.1 릴리스 노트
+
+*(릴리스: 2026년 12월 15일)*
+
+**고정:**
+
+* [3D 보기] 기본 제공 메시 수정
+* [응용 프로그램] sbsar 내보내기 수정
+
 ## V6.1 릴리스 노트
 
 *(릴리스: 2026년 12월 8일)*
 
-## 추가됨
+**추가됨**
 
 * &lbrack;3D 보기&rbrack; 세분화된 버전으로 내장 메시 업데이트
 * &lbrack;Application&rbrack; 최소 하드웨어 요구 사항 경고를 보고하는 새로운 방법
@@ -58,7 +67,7 @@ Sampler에서 더 빠르고 반응형 경험을 얻으십시오. 새로운 **성
 * &lbrack; 왼쪽 탐색 도구(equalize crop, tiling bar, 변환, repair, color..)에 대한 단축키.
 * &lbrack;UI&rbrack; qt-spectrum을 업그레이드하여 최신 아이콘 가져오기
 
-## 고정
+**고정**
 
 * &lbrack;3D 보기&rbrack; 즉각적인 UV 오프셋 및 회전 수정, OpenPBR에 대한 일반 비율 제거
 * &lbrack;3D 보기&rbrack; Linux에서 Hydra 뷰포트 렌더링 수정
